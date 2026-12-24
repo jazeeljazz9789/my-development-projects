@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" fill="none">
+  <defs>
+    <linearGradient id="foam-bg" x1="0" y1="0" x2="960" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="car-under" x1="160" y1="260" x2="820" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <radialGradient id="foam-cloud" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="80%" stop-color="#F8FAFC" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#E0F2FE" stop-opacity="0.65"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="720" fill="url(#foam-bg)"/>
+  <rect x="0" y="510" width="960" height="210" fill="#E2E8F0"/>
+
+  <!-- Car Body Covered in Snow Foam -->
+  <path d="M126 446 C122 422, 130 390, 158 378 L252 352 C304 294, 384 256, 488 256 C590 256, 668 290, 738 344 L816 364 C842 372, 854 394, 850 426 L844 456 C842 468, 830 474, 814 474 L760 474 C758 424, 720 390, 672 390 C624 390, 586 424, 584 474 L356 474 C354 424, 316 390, 268 390 C220 390, 182 424, 180 474 L142 474 C132 474, 128 462, 126 446 Z" fill="url(#car-under)"/>
+
+  <!-- Thick Snow Foam Blanket -->
+  <g fill="url(#foam-cloud)">
+    <ellipse cx="485" cy="335" rx="260" ry="62"/>
+    <ellipse cx="290" cy="395" rx="145" ry="44"/>
+    <ellipse cx="670" cy="398" rx="155" ry="44"/>
+    <ellipse cx="480" cy="410" rx="190" ry="42"/>
+    <circle cx="370" cy="300" r="46"/>
+    <circle cx="465" cy="285" r="54"/>
+    <circle cx="565" cy="296" r="48"/>
+    <circle cx="215" cy="392" r="42"/>
+    <circle cx="760" cy="398" r="44"/>
+  </g>
+
+  <!-- Foam Drip Lines -->
+  <g stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.88">
+    <line x1="260" y1="420" x2="260" y2="452"/>
+    <line x1="395" y1="426" x2="395" y2="465"/>
+    <line x1="510" y1="422" x2="510" y2="458"/>
+    <line x1="635" y1="425" x2="635" y2="462"/>
+    <line x1="742" y1="418" x2="742" y2="450"/>
+  </g>
+
+  <!-- Wheels -->
+  <g transform="translate(672, 474)">
+    <circle r="66" fill="#1E293B"/>
+    <circle r="44" fill="#94A3B8"/>
+    <circle r="14" fill="#334155"/>
+  </g>
+  <g transform="translate(268, 474)">
+    <circle r="66" fill="#1E293B"/>
+    <circle r="44" fill="#94A3B8"/>
+    <circle r="14" fill="#334155"/>
+  </g>
+
+  <!-- Iron Fallout Lift Particles -->
+  <g fill="#7C3AED" opacity="0.45">
+    <circle cx="240" cy="370" r="3"/>
+    <circle cx="310" cy="345" r="2.5"/>
+    <circle cx="590" cy="365" r="3"/>
+    <circle cx="715" cy="378" r="2.5"/>
+  </g>
+
+  <rect x="76" y="130" width="218" height="54" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <circle cx="100" cy="157" r="6" fill="#3B82F6"/>
+  <text x="116" y="153" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#0F172A">Snow Foam &amp; Iron Decon</text>
+  <text x="116" y="170" font-family="system-ui, sans-serif" font-size="11" fill="#64748B">Lifts grime before contact wash</text>
+</svg>
