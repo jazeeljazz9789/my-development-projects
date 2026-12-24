@@ -1,0 +1,33 @@
+name: mohalla_app
+description: Mohalla — local community services marketplace
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.1
+  google_fonts: ^6.1.0
+  flutter_map: ^8.3.2
+  latlong2: ^0.10.1
+  geolocator: ^14.0.2
+  geocoding: ^5.0.0
+  geolocator_web: ^4.1.4
+  http: ^1.2.0
+  flutter_secure_storage: ^11.2.0
+  shared_preferences: ^2.5.5
+  url_launcher: ^6.3.0
+  permission_handler: ^13.0.2
+  image_picker: ^1.2.4
+  path_provider: ^2.1.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true

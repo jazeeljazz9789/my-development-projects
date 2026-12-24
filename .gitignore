@@ -1,0 +1,46 @@
+# Environment files & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+key.properties
+
+# Local seed/debug data containing non-public test records
+backend/src/data/database.json
+
+# Node.js / Backend
+node_modules/
+npm-debug.log*
+coverage/
+
+# Flutter / Dart / Mobile
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+**/build/
+**/android/.gradle/
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+**/ios/Flutter/.last_build_id
+**/jdk17/
+flutter_logs.txt
+app.*.symbols
+app.*.map.json
+
+# IDE & OS
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+*.log
+.DS_Store
+Thumbs.db
