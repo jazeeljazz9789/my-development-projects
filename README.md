@@ -96,8 +96,8 @@ app/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/mohalla.git
-cd mohalla
+git clone https://github.com/jazeeljazz9789/my-development-projects.git
+cd my-development-projects
 ```
 
 ### 2. Configure the Backend
@@ -251,4 +251,4 @@ flutter test
 ## Author
 
 - **Jazeel** — Full-Stack & Mobile Developer
-- GitHub: `https://github.com/<your-username>`
+- GitHub: https://github.com/jazeeljazz9789
