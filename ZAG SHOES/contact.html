@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | SOLD OUT</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container navbar-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-main">SOLD OUT</div>
+            </a>
+
+            <nav class="nav-links">
+                <a href="index.html">HOME</a>
+                <a href="shoe-models.html">SHOE MODELS</a>
+                <a href="about.html">ABOUT US</a>
+                <a href="contact.html" aria-current="page">CONTACT US</a>
+            </nav>
+
+            <div class="nav-icons">
+                <a href="#" aria-label="Search" data-action="search"><i class="ph ph-magnifying-glass"></i></a>
+                <a href="admin-login.html" aria-label="Admin Account" title="Admin Login"><i class="ph ph-user"></i></a>
+                <a href="#" aria-label="Wishlist" data-action="wishlist"><i class="ph ph-heart"></i></a>
+                <a href="#" aria-label="Cart" class="cart-icon" data-action="cart">
+                    <i class="ph ph-shopping-bag"></i>
+                    <span class="cart-badge">0</span>
+                </a>
+                <button type="button" class="mobile-menu-btn" aria-label="Menu">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="mobile-nav">
+            <a href="index.html">HOME</a>
+            <a href="shoe-models.html">SHOE MODELS</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="contact.html" aria-current="page">CONTACT US</a>
+        </div>
+    </header>
+
+    <main class="contact-main">
+        <!-- Contact Hero Banner -->
+        <section class="contact-hero">
+            <div class="container">
+                <span class="contact-eyebrow">GET IN TOUCH · CUSTOMER CONCIERGE</span>
+                <h1 class="contact-title">CONTACT <span class="soldout-gradient">SOLD OUT</span></h1>
+                <p class="contact-subtitle">
+                    Need UK sizing guidance, live drop updates, or help with a WhatsApp order or return? Reach our team anytime.
+                </p>
+            </div>
+        </section>
+
+        <!-- Contact Grid -->
+        <section class="contact-section">
+            <div class="container contact-grid">
+                <!-- Left Column: Direct Support Info -->
+                <div class="contact-info-stack">
+                    <div class="contact-card">
+                        <div class="contact-card-icon">
+                            <i class="ph ph-whatsapp-logo" aria-hidden="true"></i>
+                        </div>
+                        <div class="contact-card-body">
+                            <h3>WhatsApp Concierge</h3>
+                            <p>Fastest support for sizing advice, order tracking, and instant drop inquiries.</p>
+                            <button type="button" class="contact-wa-link" id="directWhatsappBtn">
+                                <span>Message on WhatsApp</span>
+                                <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-card-icon">
+                            <i class="ph ph-envelope-simple" aria-hidden="true"></i>
+                        </div>
+                        <div class="contact-card-body">
+                            <h3>Email &amp; Support Hours</h3>
+                            <p><strong>support@soldoutfootwear.in</strong></p>
+                            <p class="contact-muted">Mon – Sat · 10:00 AM – 8:00 PM IST</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-card-icon">
+                            <i class="ph ph-map-pin" aria-hidden="true"></i>
+                        </div>
+                        <div class="contact-card-body">
+                            <h3>Flagship Studio &amp; Dispatch</h3>
+                            <p>100 Feet Road, Indiranagar, Bengaluru 560038</p>
+                            <p class="contact-muted">24-hour dispatch across India · Free shipping above ₹2,999</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-quick-links">
+                        <h4>Quick Help Topics</h4>
+                        <div class="contact-topic-chips">
+                            <button type="button" class="contact-chip" data-info="shipping">Shipping &amp; Delivery</button>
+                            <button type="button" class="contact-chip" data-info="returns">30-Day Returns</button>
+                            <button type="button" class="contact-chip" data-info="size-guide">UK Size Guide</button>
+                            <button type="button" class="contact-chip" data-info="track">Track Order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Message Form -->
+                <div class="contact-form-card">
+                    <h2>Send Us a Message</h2>
+                    <p class="contact-form-lead">Fill out your question below and send it straight to our team or continue directly on WhatsApp.</p>
+
+                    <form id="contactForm" class="contact-form" novalidate>
+                        <div class="contact-form-row">
+                            <div class="contact-field">
+                                <label for="contactName">Full Name</label>
+                                <input type="text" id="contactName" name="name" placeholder="Your full name" required>
+                            </div>
+                            <div class="contact-field">
+                                <label for="contactPhone">Phone / WhatsApp</label>
+                                <input type="tel" id="contactPhone" name="phone" placeholder="+91 98765 43210" required>
+                            </div>
+                        </div>
+
+                        <div class="contact-form-row">
+                            <div class="contact-field">
+                                <label for="contactEmail">Email Address</label>
+                                <input type="email" id="contactEmail" name="email" placeholder="you@example.com">
+                            </div>
+                            <div class="contact-field">
+                                <label for="contactTopic">Topic</label>
+                                <select id="contactTopic" name="topic">
+                                    <option value="Sizing & Fit">Sizing &amp; Fit Help</option>
+                                    <option value="Order Status">Order Status &amp; Tracking</option>
+                                    <option value="Returns & Exchanges">Returns &amp; Exchanges</option>
+                                    <option value="New Drops & Restocks">New Drops &amp; Restocks</option>
+                                    <option value="General Inquiry">General Inquiry</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="contact-field">
+                            <label for="contactMessage">Message</label>
+                            <textarea id="contactMessage" name="message" rows="5" placeholder="Tell us which sneaker, UK size, or order you need help with..." required></textarea>
+                        </div>
+
+                        <div class="contact-status" id="contactStatus" role="status" hidden></div>
+
+                        <div class="contact-actions">
+                            <button type="submit" class="btn btn-dark contact-submit-btn">SEND MESSAGE</button>
+                            <button type="button" class="contact-wa-btn" id="formWhatsappBtn">
+                                <i class="ph ph-whatsapp-logo" aria-hidden="true"></i>
+                                <span>SEND VIA WHATSAPP</span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="logo footer-logo">
+                    <div class="logo-main">SOLD OUT</div>
+                </a>
+                <p>Step up your style.<br>Own every step.</p>
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i
+                            class="ph ph-instagram-logo"></i></a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i
+                            class="ph ph-facebook-logo"></i></a>
+                    <a href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok"><i
+                            class="ph ph-tiktok-logo"></i></a>
+                    <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i
+                            class="ph ph-youtube-logo"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>SHOP</h4>
+                <ul>
+                    <li><a href="category.html?type=new-in">New In</a></li>
+                    <li><a href="shoe-models.html">Shoe Models</a></li>
+                    <li><a href="category.html?type=sneakers">Sneakers</a></li>
+                    <li><a href="category.html?type=sports">Sports</a></li>
+                    <li><a href="category.html?type=formal">Formal</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>CUSTOMER CARE</h4>
+                <ul>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="#" data-info="shipping">Shipping &amp; Delivery</a></li>
+                    <li><a href="#" data-info="returns">Returns &amp; Exchanges</a></li>
+                    <li><a href="#" data-info="size-guide">Size Guide</a></li>
+                    <li><a href="#" data-info="track">Track Order</a></li>
+                    <li><a href="#" data-info="faq">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>COMPANY</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="#" data-info="stores">Our Stores</a></li>
+                    <li><a href="admin-login.html">Store Admin</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>HELP</h4>
+                <ul>
+                    <li><a href="#" data-info="faq">Help &amp; FAQ</a></li>
+                    <li><a href="#" data-info="payment">Payment Options</a></li>
+                    <li><a href="category.html?type=all">Browse Catalog</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 SOLD OUT FOOTWEAR. All rights reserved.</p>
+            <div class="payment-icons">
+                <i class="ph ph-credit-card"></i>
+                <i class="ph ph-paypal-logo"></i>
+                <i class="ph ph-apple-logo"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="env.config.js"></script>
+    <script src="supabase-config.js"></script>
+    <script src="script.js"></script>
+    <script src="contact.js"></script>
+</body>
+
+</html>
