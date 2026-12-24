@@ -21,8 +21,8 @@ A website project for mobile car detailing services.
 ### 5. Pickle Updated
 A web development project.
 
-### 6.mohalla app
-flutter app
+### 6.Mohalla App
+A flutter app
 
 ## 👨‍💻 About Me
 
