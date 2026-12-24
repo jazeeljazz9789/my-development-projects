@@ -21,15 +21,6 @@ A website project for mobile car detailing services.
 ### 5. Pickle Updated
 A web development project.
 
-## 🛠️ Technologies
-
-- HTML
-- CSS
-- JavaScript
-- React
-- Tailwind CSS
-- Other web development tools
-
 ## 👨‍💻 About Me
 
 I am a developer interested in building websites and applications, learning new technologies, and improving my programming skills.
