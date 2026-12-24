@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shoe Models | SOLD OUT</title>
+    <meta name="description" content="Explore SOLD OUT Men's Shoe Models across Sports, Casual, and Formal editions.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="shoe-models.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body class="shoe-models-page">
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container navbar-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-main">SOLD OUT</div>
+            </a>
+
+            <nav class="nav-links">
+                <a href="index.html">HOME</a>
+                <a href="shoe-models.html" aria-current="page">SHOE MODELS</a>
+                <a href="about.html">ABOUT US</a>
+                <a href="contact.html">CONTACT US</a>
+            </nav>
+
+            <div class="nav-icons">
+                <a href="#" aria-label="Search" data-action="search"><i class="ph ph-magnifying-glass"></i></a>
+                <a href="admin-login.html" aria-label="Admin Account" title="Admin Login"><i class="ph ph-user"></i></a>
+                <a href="#" aria-label="Wishlist" data-action="wishlist"><i class="ph ph-heart"></i></a>
+                <a href="#" aria-label="Cart" class="cart-icon" data-action="cart">
+                    <i class="ph ph-shopping-bag"></i>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </a>
+                <button type="button" class="mobile-menu-btn" aria-label="Menu">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="mobile-nav">
+            <a href="index.html">HOME</a>
+            <a href="shoe-models.html" aria-current="page">SHOE MODELS</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="contact.html">CONTACT US</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Interactive Shoe Model Stage (Page 2) -->
+        <section class="hero-section" id="heroStage">
+            <div class="hero-container">
+                <div class="hero-top-corner">
+                    <span class="hero-eyebrow">
+                        <span class="hero-eyebrow-dot"></span>
+                        Page 2 · Men&apos;s Shoe Models
+                    </span>
+
+                    <a href="index.html" class="btn-hero-outline">
+                        <i class="ph ph-arrow-left" aria-hidden="true"></i>
+                        <span>Back to Page 1</span>
+                    </a>
+                </div>
+
+                <div class="hero-inner">
+                    <div class="hero-copy">
+                        <h1 class="hero-title" id="heroShoeName">Sold Out Air Classic 90</h1>
+                        <p class="hero-subtitle" id="heroShoeTagline"></p>
+
+                        <div class="hero-cta-row">
+                            <button type="button" class="btn-hero-solid" id="heroShopBtn">
+                                <span>SHOP NOW</span>
+                                <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+                            </button>
+                            <span class="hero-price-pill" id="heroShoePrice"></span>
+                        </div>
+                    </div>
+
+                    <div class="hero-visual-stage">
+                        <div class="hero-shoe-watermark" aria-hidden="true" id="heroWatermark"></div>
+
+                        <div class="hero-shoe-float">
+                            <img src="SHOES/models/airmax-white.png" alt="Sold Out Air Classic 90" class="hero-shoe-img" id="heroShoeImg">
+                        </div>
+                        <div class="hero-shoe-shadow" aria-hidden="true"></div>
+
+                        <div class="hero-shoe-caption">
+                            <span class="swatch-dot" id="heroSwatchDot"></span>
+                            <span id="heroColorway"></span>
+                            <span style="opacity: 0.45">|</span>
+                            <span id="heroSubcategory"></span>
+                            <button type="button" class="hero-motion-btn" id="toggleFloatBtn" aria-label="Pause shoe animation" title="Pause animation">
+                                <i class="ph ph-pause" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deck Switcher -->
+                <div class="model-switcher-row">
+                    <div class="model-cards-track" id="modelCardsTrack" role="tablist" aria-label="Shoe models">
+                        <!-- Rendered by shoe-models.js -->
+                    </div>
+
+                    <button type="button" class="model-arrow-btn model-arrow-desktop" id="nextModelBtn" aria-label="Next shoe model">
+                        <i class="ph ph-caret-right" aria-hidden="true"></i>
+                    </button>
+                </div>
+
+                <div class="model-mobile-controls">
+                    <button type="button" class="model-arrow-btn" id="mobilePrevBtn" aria-label="Previous shoe model">
+                        <i class="ph ph-caret-left" aria-hidden="true"></i>
+                    </button>
+                    <button type="button" class="model-arrow-btn" id="mobileNextBtn" aria-label="Next shoe model">
+                        <i class="ph ph-caret-right" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Native Quick View Modal -->
+    <dialog class="quick-view-dialog" id="quickViewDialog" closedby="any" aria-labelledby="qvTitle">
+        <div class="qv-layout">
+            <div class="qv-media">
+                <img src="" alt="" id="qvImage">
+            </div>
+            <div class="qv-details">
+                <button type="button" class="qv-close" id="qvCloseBtn" aria-label="Close quick view">
+                    <i class="ph ph-x" aria-hidden="true"></i>
+                </button>
+                <span class="qv-category" id="qvCategory"></span>
+                <h1 class="qv-title" id="qvTitle"></h1>
+                <div class="qv-price" id="qvPrice"></div>
+                <p class="qv-desc" id="qvDesc"></p>
+
+                <div>
+                    <p class="qv-category" style="margin-bottom: 8px;">Select UK Size</p>
+                    <div class="qv-sizes" id="qvSizes">
+                        <button type="button" class="qv-size-btn" aria-pressed="false">UK 7</button>
+                        <button type="button" class="qv-size-btn" aria-pressed="true">UK 8</button>
+                        <button type="button" class="qv-size-btn" aria-pressed="false">UK 9</button>
+                        <button type="button" class="qv-size-btn" aria-pressed="false">UK 10</button>
+                        <button type="button" class="qv-size-btn" aria-pressed="false">UK 11</button>
+                    </div>
+                </div>
+
+                <button type="button" class="qv-add-btn" id="qvAddBtn">Add to Bag</button>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="logo footer-logo">
+                    <div class="logo-main">SOLD OUT</div>
+                </a>
+                <p>Step up your style.<br>Own every step.</p>
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+                    <a href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok"><i class="ph ph-tiktok-logo"></i></a>
+                    <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="ph ph-youtube-logo"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>SHOP</h4>
+                <ul>
+                    <li><a href="category.html?type=new-in">New In</a></li>
+                    <li><a href="shoe-models.html">Shoe Models</a></li>
+                    <li><a href="category.html?type=sneakers">Sneakers</a></li>
+                    <li><a href="category.html?type=sports">Sports</a></li>
+                    <li><a href="category.html?type=formal">Formal</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>CUSTOMER CARE</h4>
+                <ul>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="#" data-info="shipping">Shipping &amp; Delivery</a></li>
+                    <li><a href="#" data-info="returns">Returns &amp; Exchanges</a></li>
+                    <li><a href="#" data-info="size-guide">Size Guide</a></li>
+                    <li><a href="#" data-info="track">Track Order</a></li>
+                    <li><a href="#" data-info="faq">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>COMPANY</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="#" data-info="stores">Our Stores</a></li>
+                    <li><a href="admin-login.html">Store Admin</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>HELP</h4>
+                <ul>
+                    <li><a href="#" data-info="faq">Help &amp; FAQ</a></li>
+                    <li><a href="#" data-info="payment">Payment Options</a></li>
+                    <li><a href="category.html?type=all">Browse Catalog</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 SOLD OUT FOOTWEAR. All rights reserved.</p>
+            <div class="payment-icons">
+                <i class="ph ph-credit-card"></i>
+                <i class="ph ph-paypal-logo"></i>
+                <i class="ph ph-apple-logo"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="env.config.js"></script>
+    <script src="supabase-config.js"></script>
+    <script src="script.js"></script>
+    <script src="shoe-models.js"></script>
+</body>
+</html>

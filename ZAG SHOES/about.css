@@ -1,0 +1,481 @@
+/* ==========================================================================
+   SOLD OUT — Standalone Editorial About Us Page (about.html)
+   Palette:
+     #FFFFFF primary background | #111111 headings | #555555 paragraphs
+     #888888 secondary text     | #F5F5F5 alt bg   | #E5E5E5 borders
+   ========================================================================== */
+
+body.about-page {
+    background-color: #FFFFFF;
+    color: #111111;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.about-page .navbar {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E5E5E5;
+}
+
+.about-page .nav-links a::after,
+.about-page .mobile-nav a::after {
+    background: #111111;
+    border-radius: 0;
+}
+
+.about-main {
+    background-color: #FFFFFF;
+    width: 100%;
+}
+
+.about-container {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 clamp(20px, 5vw, 48px);
+}
+
+/* Top Back Button Bar */
+.about-top-bar {
+    padding: 24px 0 8px;
+    background-color: #FFFFFF;
+}
+
+.about-back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    border: 1px solid #E5E5E5;
+    background-color: #FFFFFF;
+    color: #111111;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+
+.about-back-btn:hover {
+    background-color: #111111;
+    color: #FFFFFF;
+    border-color: #111111;
+    transform: translateX(-2px);
+}
+
+/* Shared Section Bands & Typography */
+.about-band {
+    padding: clamp(64px, 8.5vw, 112px) 0;
+    border-bottom: 1px solid #E5E5E5;
+}
+
+.about-intro-band {
+    padding-top: clamp(32px, 5vw, 64px);
+}
+
+.about-label {
+    display: block;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: #888888;
+    margin-bottom: 18px;
+}
+
+.about-display-heading {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: clamp(2.4rem, 5.2vw, 4.4rem);
+    line-height: 1.04;
+    letter-spacing: 0.015em;
+    text-transform: uppercase;
+    color: #111111;
+    margin-bottom: 24px;
+}
+
+.about-section-heading {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.9rem, 3.6vw, 3rem);
+    line-height: 1.08;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: #111111;
+    margin-bottom: 20px;
+}
+
+.about-paragraph {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.95rem, 1.15vw, 1.04rem);
+    font-weight: 400;
+    line-height: 1.8;
+    color: #555555;
+    margin-bottom: 16px;
+}
+
+.about-paragraph:last-child {
+    margin-bottom: 0;
+}
+
+.about-section-head {
+    max-width: 720px;
+    margin-bottom: clamp(40px, 6vw, 64px);
+}
+
+.about-section-lead {
+    max-width: 560px;
+}
+
+/* Two-Column Editorial Layouts */
+.about-two-col {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    gap: clamp(36px, 6vw, 84px);
+    align-items: center;
+}
+
+.about-two-col-story {
+    align-items: start;
+}
+
+/* Grey Image Placeholders (zero images, clean architectural styling) */
+.about-placeholder {
+    width: 100%;
+    background-color: #F5F5F5;
+    border: 1px solid #E5E5E5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.about-placeholder:hover {
+    background-color: #EFEFEF;
+    border-color: #CCCCCC;
+}
+
+.about-placeholder-tall {
+    aspect-ratio: 4 / 3.4;
+}
+
+.about-placeholder-story {
+    aspect-ratio: 4 / 3.6;
+}
+
+.about-placeholder-square {
+    aspect-ratio: 4 / 3.4;
+}
+
+.about-placeholder-wide {
+    aspect-ratio: 16 / 10;
+}
+
+.about-placeholder-label {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.74rem;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #888888;
+    text-align: center;
+}
+
+.about-figure {
+    margin: 0;
+}
+
+.about-caption {
+    margin-top: 12px;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #888888;
+}
+
+/* 4. Our Philosophy */
+.about-philosophy-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(28px, 4vw, 48px);
+}
+
+.philosophy-item {
+    padding-top: 24px;
+    border-top: 1px solid #111111;
+    transition: transform 0.25s ease;
+}
+
+.philosophy-item:hover {
+    transform: translateY(-3px);
+}
+
+.philosophy-num {
+    display: block;
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(2.1rem, 3.2vw, 2.8rem);
+    font-weight: 700;
+    line-height: 1;
+    color: #888888;
+    margin-bottom: 18px;
+}
+
+.philosophy-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #111111;
+    margin-bottom: 12px;
+}
+
+/* 5. Why SOLD OUT? */
+.about-features-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: clamp(24px, 3vw, 36px);
+}
+
+.about-feature-item {
+    padding: 28px 0 12px;
+    border-top: 1px solid #E5E5E5;
+    transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.about-feature-item:hover {
+    border-top-color: #111111;
+    transform: translateY(-3px);
+}
+
+.about-feature-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid #E5E5E5;
+    background-color: #F5F5F5;
+    color: #111111;
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+}
+
+.about-feature-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 600;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: #111111;
+    margin-bottom: 10px;
+}
+
+/* 6. Our Collection */
+.about-collection-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(20px, 3vw, 32px);
+}
+
+.collection-placeholder-card {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.collection-placeholder-meta {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #E5E5E5;
+}
+
+.collection-num {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    color: #888888;
+}
+
+.collection-name {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #111111;
+}
+
+/* 7. Our Mission (Full-Width Light Grey) */
+.about-mission-band {
+    background-color: #F5F5F5;
+    border-bottom: 1px solid #E5E5E5;
+}
+
+.about-mission-inner {
+    max-width: 860px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.about-mission-heading {
+    margin-bottom: 24px;
+}
+
+.about-mission-copy {
+    max-width: 680px;
+    margin: 0 auto;
+    font-size: clamp(1rem, 1.3vw, 1.12rem);
+}
+
+/* 8. Our Vision */
+.about-vision-band {
+    border-bottom: none;
+}
+
+/* 9. Interactive Image-to-Particle Showcase */
+.about-particle-band {
+    background-color: #050505;
+    color: #FFFFFF;
+    padding: clamp(56px, 8vw, 96px) 0 clamp(64px, 9vw, 108px);
+    overflow: hidden;
+}
+
+.particle-header {
+    text-align: center;
+    max-width: 640px;
+    margin: 0 auto clamp(28px, 4vw, 44px);
+}
+
+.particle-heading {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.4rem, 2.8vw, 2.15rem);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    margin-bottom: 10px;
+}
+
+.particle-subtext {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.92rem, 1.2vw, 1.04rem);
+    color: #A1A1AA;
+    line-height: 1.6;
+}
+
+.particle-stage {
+    position: relative;
+    width: min(100%, 1180px);
+    aspect-ratio: 2.6 / 1;
+    min-height: 200px;
+    max-height: 460px;
+    margin: 0 auto;
+    background-color: #050505;
+    overflow: hidden;
+    touch-action: pan-y;
+}
+
+.particle-canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    cursor: crosshair;
+}
+
+.particle-fallback {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.particle-fallback[hidden] {
+    display: none;
+}
+
+/* Smooth Scroll Animations */
+.reveal {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+                transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.reveal-delay-1 {
+    transition-delay: 0.08s;
+}
+
+.reveal-delay-2 {
+    transition-delay: 0.16s;
+}
+
+.reveal-delay-3 {
+    transition-delay: 0.24s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .about-back-btn,
+    .about-placeholder,
+    .philosophy-item,
+    .about-feature-item,
+    .about-statement-link {
+        transition: none;
+    }
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1024px) {
+    .about-features-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 860px) {
+    .about-two-col {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .about-philosophy-grid,
+    .about-collection-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+}
+
+@media (max-width: 600px) {
+    .about-features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-top-bar {
+        padding: 18px 0 4px;
+    }
+
+    .particle-stage {
+        width: calc(100% + 28px);
+        margin-left: -14px;
+        margin-right: -14px;
+        aspect-ratio: 2.15 / 1;
+        min-height: 170px;
+    }
+}

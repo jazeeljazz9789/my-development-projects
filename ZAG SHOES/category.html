@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Category | SOLD OUT</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons for modern, clean icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <style>
+        .category-hero {
+            background-color: var(--color-grey-light);
+            padding: 60px 0;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .category-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container navbar-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-main">SOLD OUT</div>
+            </a>
+
+            <nav class="nav-links">
+                <a href="index.html">HOME</a>
+                <a href="shoe-models.html">SHOE MODELS</a>
+                <a href="about.html">ABOUT US</a>
+                <a href="contact.html">CONTACT US</a>
+            </nav>
+
+            <div class="nav-icons">
+                <a href="#" aria-label="Search" data-action="search"><i class="ph ph-magnifying-glass"></i></a>
+                <a href="admin-login.html" aria-label="Admin Account" title="Admin Login"><i class="ph ph-user"></i></a>
+                <a href="#" aria-label="Wishlist" data-action="wishlist"><i class="ph ph-heart"></i></a>
+                <a href="#" aria-label="Cart" class="cart-icon" data-action="cart">
+                    <i class="ph ph-shopping-bag"></i>
+                    <span class="cart-badge">0</span>
+                </a>
+                <button type="button" class="mobile-menu-btn" aria-label="Menu">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="mobile-nav">
+            <a href="index.html">HOME</a>
+            <a href="shoe-models.html">SHOE MODELS</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="contact.html">CONTACT US</a>
+        </div>
+    </header>
+
+    <!-- Category Header -->
+    <section class="category-hero">
+        <div class="container">
+            <h1 id="category-title">CATEGORY</h1>
+            <p id="category-desc" style="color: var(--color-grey-dark);">Explore our premium collection.</p>
+        </div>
+    </section>
+
+    <!-- Product Grid Container -->
+    <section class="best-sellers section-padding" style="padding-top: 0;">
+        <div class="container">
+            <div class="catalog-toolbar">
+                <span class="results-count" id="resultsCount">0 Results</span>
+                <button type="button" class="filter-trigger-btn" id="openFilterBtn">
+                    <span>Filter</span>
+                    <span class="filter-active-badge" id="filterActiveBadge" hidden>0</span>
+                    <i class="ph ph-sliders-horizontal" aria-hidden="true"></i>
+                </button>
+            </div>
+            <!-- Responsive category grid (layout controlled by styles.css) -->
+            <div id="dynamic-product-grid" class="product-grid">
+                <!-- Products will be dynamically injected here by category.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Nike-style Filter Dialog -->
+    <dialog class="filter-dialog" id="filterDialog" closedby="any" aria-labelledby="filterDialogTitle">
+        <div class="fd-header">
+            <h2 class="fd-title" id="filterDialogTitle">Filter</h2>
+            <button type="button" class="fd-close" id="closeFilterBtn" aria-label="Close filter">
+                <i class="ph ph-x" aria-hidden="true"></i>
+            </button>
+        </div>
+
+        <div class="fd-body">
+            <!-- Sort By -->
+            <div class="fd-section">
+                <h3 class="fd-section-title">Sort By</h3>
+                <div class="fd-radio-list">
+                    <label class="fd-radio-row">
+                        <input type="radio" name="sortBy" value="featured" checked>
+                        <span class="fd-radio-circle"></span>
+                        <span>Featured</span>
+                    </label>
+                    <label class="fd-radio-row">
+                        <input type="radio" name="sortBy" value="newest">
+                        <span class="fd-radio-circle"></span>
+                        <span>Newest</span>
+                    </label>
+                    <label class="fd-radio-row">
+                        <input type="radio" name="sortBy" value="price-desc">
+                        <span class="fd-radio-circle"></span>
+                        <span>Price: High-Low</span>
+                    </label>
+                    <label class="fd-radio-row">
+                        <input type="radio" name="sortBy" value="price-asc">
+                        <span class="fd-radio-circle"></span>
+                        <span>Price: Low-High</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Category -->
+            <div class="fd-section">
+                <h3 class="fd-section-title">Category</h3>
+                <div class="fd-check-list" id="filterCategoryList">
+                    <!-- Rendered dynamically by category.js -->
+                </div>
+            </div>
+
+            <!-- Size -->
+            <div class="fd-section">
+                <h3 class="fd-section-title">Size</h3>
+                <div class="fd-size-grid">
+                    <button type="button" class="fd-size-btn fd-size-wide" data-size="5.5">5.5</button>
+                    <button type="button" class="fd-size-btn fd-size-wide" data-size="6">6 (EU 40)</button>
+                    <button type="button" class="fd-size-btn" data-size="7">7</button>
+                    <button type="button" class="fd-size-btn" data-size="8">8</button>
+                    <button type="button" class="fd-size-btn" data-size="9">9</button>
+                    <button type="button" class="fd-size-btn" data-size="10">10</button>
+                    <button type="button" class="fd-size-btn fd-size-wide" data-size="11">11</button>
+                    <button type="button" class="fd-size-btn fd-size-wide" data-size="12">12</button>
+                </div>
+            </div>
+
+            <!-- Product Label -->
+            <div class="fd-section">
+                <h3 class="fd-section-title">Product Label</h3>
+                <label class="fd-check-row">
+                    <input type="checkbox" id="filterJustIn">
+                    <span class="fd-check-box"><i class="ph ph-check" aria-hidden="true"></i></span>
+                    <span>Just In</span>
+                </label>
+            </div>
+
+            <!-- Launched In -->
+            <div class="fd-section">
+                <h3 class="fd-section-title">Launched In</h3>
+                <label class="fd-check-row">
+                    <input type="checkbox" id="filterLast30">
+                    <span class="fd-check-box"><i class="ph ph-check" aria-hidden="true"></i></span>
+                    <span>Last 30 days</span>
+                </label>
+            </div>
+
+            <!-- Colour -->
+            <div class="fd-section fd-section-last">
+                <h3 class="fd-section-title">Colour</h3>
+                <div class="fd-color-grid">
+                    <button type="button" class="fd-color-btn" data-color="white">
+                        <span class="fd-color-dot" style="background:#FFFFFF; border:1px solid #CACACB;"><i class="ph ph-check" style="color:#111;"></i></span>
+                        <span>White</span>
+                    </button>
+                    <button type="button" class="fd-color-btn" data-color="black">
+                        <span class="fd-color-dot" style="background:#111111;"><i class="ph ph-check"></i></span>
+                        <span>Black</span>
+                    </button>
+                    <button type="button" class="fd-color-btn" data-color="red">
+                        <span class="fd-color-dot" style="background:#DC2626;"><i class="ph ph-check"></i></span>
+                        <span>Red</span>
+                    </button>
+                    <button type="button" class="fd-color-btn" data-color="blue">
+                        <span class="fd-color-dot" style="background:#1D4ED8;"><i class="ph ph-check"></i></span>
+                        <span>Blue</span>
+                    </button>
+                    <button type="button" class="fd-color-btn" data-color="grey">
+                        <span class="fd-color-dot" style="background:#737373;"><i class="ph ph-check"></i></span>
+                        <span>Grey</span>
+                    </button>
+                    <button type="button" class="fd-color-btn" data-color="brown">
+                        <span class="fd-color-dot" style="background:#6B4423;"><i class="ph ph-check"></i></span>
+                        <span>Brown</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="fd-footer">
+            <button type="button" class="fd-btn-clear" id="clearFilterBtn">Clear</button>
+            <button type="button" class="fd-btn-apply" id="applyFilterBtn">Apply</button>
+        </div>
+    </dialog>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container newsletter-inner">
+            <div class="newsletter-text">
+                <i class="ph ph-envelope-simple"></i>
+                <div>
+                    <h4>STAY IN THE LOOP</h4>
+                    <p>Sign up for exclusive offers, new drops and more.</p>
+                </div>
+            </div>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit" class="btn btn-dark">SUBSCRIBE</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="logo footer-logo">
+                    <div class="logo-main">SOLD OUT</div>
+                </a>
+                <p>Step up your style.<br>Own every step.</p>
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+                    <a href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok"><i class="ph ph-tiktok-logo"></i></a>
+                    <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="ph ph-youtube-logo"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4>SHOP</h4>
+                <ul>
+                    <li><a href="category.html?type=new-in">New In</a></li>
+                    <li><a href="shoe-models.html">Shoe Models</a></li>
+                    <li><a href="category.html?type=sneakers">Sneakers</a></li>
+                    <li><a href="category.html?type=sports">Sports</a></li>
+                    <li><a href="category.html?type=formal">Formal</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>CUSTOMER CARE</h4>
+                <ul>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="#" data-info="shipping">Shipping & Delivery</a></li>
+                    <li><a href="#" data-info="returns">Returns & Exchanges</a></li>
+                    <li><a href="#" data-info="size-guide">Size Guide</a></li>
+                    <li><a href="#" data-info="track">Track Order</a></li>
+                    <li><a href="#" data-info="faq">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>COMPANY</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="#" data-info="stores">Our Stores</a></li>
+                    <li><a href="admin-login.html">Store Admin</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>HELP</h4>
+                <ul>
+                    <li><a href="#" data-info="faq">Help & FAQ</a></li>
+                    <li><a href="#" data-info="payment">Payment Options</a></li>
+                    <li><a href="category.html?type=all">Browse Catalog</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 SOLD OUT FOOTWEAR. All rights reserved.</p>
+            <div class="payment-icons">
+                <i class="ph ph-credit-card"></i>
+                <i class="ph ph-paypal-logo"></i>
+                <i class="ph ph-apple-logo"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="env.config.js"></script>
+    <script src="supabase-config.js"></script>
+    <script src="script.js"></script>
+    <script src="category.js"></script>
+</body>
+</html>

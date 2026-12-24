@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" fill="none">
+  <defs>
+    <linearGradient id="bg-sky" x1="0" y1="0" x2="960" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#EFF4FB"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="body-paint" x1="160" y1="260" x2="820" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="45%" stop-color="#334155"/>
+      <stop offset="70%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="glass-tint" x1="290" y1="255" x2="640" y2="335" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CBD5E1" stop-opacity="0.85"/>
+      <stop offset="48%" stop-color="#94A3B8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="gloss-sweep" x1="200" y1="240" x2="760" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.48"/>
+      <stop offset="45%" stop-color="#93C5FD" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="floor-shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0.32"/>
+      <stop offset="70%" stop-color="#0F172A" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="studio-glow" cx="50%" cy="32%" r="52%">
+      <stop offset="0%" stop-color="#DBEAFE" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#DBEAFE" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="960" height="720" fill="url(#bg-sky)"/>
+  <ellipse cx="480" cy="240" rx="440" ry="220" fill="url(#studio-glow)"/>
+
+  <!-- Subtle architectural backdrop lines -->
+  <g stroke="#CBD5E1" stroke-width="1" opacity="0.65">
+    <line x1="0" y1="510" x2="960" y2="510"/>
+    <line x1="120" y1="80" x2="120" y2="510"/>
+    <line x1="360" y1="80" x2="360" y2="510"/>
+    <line x1="600" y1="80" x2="600" y2="510"/>
+    <line x1="840" y1="80" x2="840" y2="510"/>
+  </g>
+
+  <!-- Studio Floor -->
+  <rect x="0" y="510" width="960" height="210" fill="#F1F5F9"/>
+  <ellipse cx="485" cy="522" rx="375" ry="28" fill="url(#floor-shadow)"/>
+
+  <!-- Sleek Fastback Sedan Silhouette -->
+  <g>
+    <!-- Lower Body -->
+    <path d="M126 446 C122 422, 130 390, 158 378 L252 352 C304 294, 384 256, 488 256 C590 256, 668 290, 738 344 L816 364 C842 372, 854 394, 850 426 L844 456 C842 468, 830 474, 814 474 L760 474 C758 424, 720 390, 672 390 C624 390, 586 424, 584 474 L356 474 C354 424, 316 390, 268 390 C220 390, 182 424, 180 474 L142 474 C132 474, 128 462, 126 446 Z" fill="url(#body-paint)"/>
+
+    <!-- Roofline & Specular Paint Reflection -->
+    <path d="M254 352 C308 295, 388 259, 488 259 C586 259, 662 292, 730 344 L694 348 C632 302, 566 276, 486 276 C404 276, 336 306, 286 352 Z" fill="url(#gloss-sweep)"/>
+
+    <!-- Side Shoulder Crease Highlight -->
+    <path d="M168 392 C290 368, 560 362, 818 378" stroke="#93C5FD" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M366 438 L572 438" stroke="#64748B" stroke-opacity="0.45" stroke-width="1.5" stroke-linecap="round"/>
+
+    <!-- Cabin Greenhouse Windows -->
+    <path d="M294 346 C340 302, 408 274, 486 274 C562 274, 624 298, 678 340 L630 344 L488 344 L294 346 Z" fill="url(#glass-tint)"/>
+    <line x1="478" y1="274" x2="472" y2="344" stroke="#0F172A" stroke-width="5"/>
+    <line x1="600" y1="292" x2="626" y2="342" stroke="#0F172A" stroke-width="3"/>
+
+    <!-- Side Mirror -->
+    <path d="M622 346 L652 338 C658 338, 662 344, 658 350 L626 354 Z" fill="#1E293B" stroke="#94A3B8" stroke-width="1"/>
+
+    <!-- LED Headlight (Right / Front) -->
+    <path d="M776 376 L832 384 C838 386, 840 396, 826 398 L774 392 Z" fill="#E0F2FE"/>
+    <path d="M780 385 L828 391" stroke="#3B82F6" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- LED Taillight (Left / Rear) -->
+    <path d="M134 388 L174 382 L170 396 L132 398 Z" fill="#EF4444" fill-opacity="0.88"/>
+
+    <!-- Front Wheel -->
+    <g transform="translate(672, 474)">
+      <circle r="68" fill="#0F172A"/>
+      <circle r="54" fill="#1E293B"/>
+      <circle r="46" fill="#CBD5E1"/>
+      <circle r="41" fill="#F8FAFC"/>
+      <g stroke="#334155" stroke-width="4" stroke-linecap="round">
+        <line x1="0" y1="-38" x2="0" y2="38"/>
+        <line x1="-38" y1="0" x2="38" y2="0"/>
+        <line x1="-27" y1="-27" x2="27" y2="27"/>
+        <line x1="-27" y1="27" x2="27" y2="-27"/>
+      </g>
+      <circle r="13" fill="#0F172A"/>
+      <circle r="6" fill="#1D4ED8"/>
+    </g>
+
+    <!-- Rear Wheel -->
+    <g transform="translate(268, 474)">
+      <circle r="68" fill="#0F172A"/>
+      <circle r="54" fill="#1E293B"/>
+      <circle r="46" fill="#CBD5E1"/>
+      <circle r="41" fill="#F8FAFC"/>
+      <g stroke="#334155" stroke-width="4" stroke-linecap="round">
+        <line x1="0" y1="-38" x2="0" y2="38"/>
+        <line x1="-38" y1="0" x2="38" y2="0"/>
+        <line x1="-27" y1="-27" x2="27" y2="27"/>
+        <line x1="-27" y1="27" x2="27" y2="-27"/>
+      </g>
+      <circle r="13" fill="#0F172A"/>
+      <circle r="6" fill="#1D4ED8"/>
+    </g>
+  </g>
+
+  <!-- Gloss Sparkle & Ceramic Water Beading Accents -->
+  <g fill="#FFFFFF" opacity="0.9">
+    <path d="M518 232 L522 246 L536 250 L522 254 L518 268 L514 254 L500 250 L514 246 Z"/>
+    <path d="M750 318 L753 327 L762 330 L753 333 L750 342 L747 333 L738 330 L747 327 Z"/>
+    <circle cx="430" cy="272" r="3" fill="#BAE6FD"/>
+    <circle cx="446" cy="268" r="2.2" fill="#BAE6FD"/>
+    <circle cx="562" cy="270" r="2.8" fill="#BAE6FD"/>
+    <circle cx="718" cy="348" r="3" fill="#BAE6FD"/>
+  </g>
+
+  <!-- Subtle Technical Telemetry Callouts -->
+  <g font-family="system-ui, sans-serif" font-size="12" font-weight="600">
+    <rect x="76" y="130" width="186" height="54" rx="12" fill="#FFFFFF" fill-opacity="0.9" stroke="#E2E8F0"/>
+    <circle cx="100" cy="157" r="6" fill="#059669"/>
+    <text x="116" y="153" fill="#0F172A">9H Ceramic Seal</text>
+    <text x="116" y="170" fill="#64748B" font-size="11" font-weight="500">110° Hydrophobic Bead</text>
+
+    <rect x="688" y="148" width="196" height="54" rx="12" fill="#FFFFFF" fill-opacity="0.9" stroke="#E2E8F0"/>
+    <circle cx="712" cy="175" r="6" fill="#1D4ED8"/>
+    <text x="728" y="171" fill="#0F172A">100% Doorstep Bay</text>
+    <text x="728" y="188" fill="#64748B" font-size="11" font-weight="500">pH-Neutral · Zero Swirl</text>
+  </g>
+</svg>

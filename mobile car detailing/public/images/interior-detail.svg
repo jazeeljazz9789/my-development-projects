@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" fill="none">
+  <defs>
+    <linearGradient id="cabin-bg" x1="0" y1="0" x2="960" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF7F2"/>
+      <stop offset="100%" stop-color="#ECE7DF"/>
+    </linearGradient>
+    <linearGradient id="leather" x1="220" y1="180" x2="740" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B47B48"/>
+      <stop offset="100%" stop-color="#8C582D"/>
+    </linearGradient>
+    <linearGradient id="dash" x1="120" y1="280" x2="840" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="720" fill="url(#cabin-bg)"/>
+
+  <!-- Leather Seats Silhouette -->
+  <g>
+    <!-- Left Bucket Seat -->
+    <rect x="200" y="185" width="215" height="315" rx="34" fill="url(#leather)"/>
+    <rect x="255" y="115" width="105" height="62" rx="22" fill="#9A6436"/>
+    <rect x="232" y="215" width="150" height="245" rx="18" stroke="#E7D3BC" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="6 5"/>
+    <!-- Right Bucket Seat -->
+    <rect x="545" y="185" width="215" height="315" rx="34" fill="url(#leather)"/>
+    <rect x="600" y="115" width="105" height="62" rx="22" fill="#9A6436"/>
+    <rect x="577" y="215" width="150" height="245" rx="18" stroke="#E7D3BC" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="6 5"/>
+  </g>
+
+  <!-- Center Console & Dashboard Foreground -->
+  <path d="M80 490 C280 448, 680 448, 880 490 L880 650 L80 650 Z" fill="url(#dash)"/>
+  <rect x="405" y="476" width="150" height="174" rx="16" fill="#334155"/>
+  <rect x="432" y="502" width="96" height="58" rx="8" fill="#0F172A" stroke="#475569"/>
+
+  <!-- Steering Wheel (Left Side) -->
+  <g transform="translate(275, 455)">
+    <circle r="86" stroke="#0F172A" stroke-width="18"/>
+    <circle r="86" stroke="#475569" stroke-width="2"/>
+    <circle r="28" fill="#1E293B"/>
+    <line x1="-68" y1="0" x2="-28" y2="0" stroke="#0F172A" stroke-width="14"/>
+    <line x1="28" y1="0" x2="68" y2="0" stroke="#0F172A" stroke-width="14"/>
+    <line x1="0" y1="28" x2="0" y2="72" stroke="#0F172A" stroke-width="14"/>
+  </g>
+
+  <!-- Sanitization Steam Mist -->
+  <g stroke="#059669" stroke-width="2" stroke-linecap="round" opacity="0.55">
+    <path d="M450 385 Q460 365 448 345"/>
+    <path d="M480 390 Q492 365 478 340"/>
+    <path d="M510 385 Q520 365 508 345"/>
+  </g>
+
+  <rect x="76" y="76" width="224" height="54" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <circle cx="100" cy="103" r="6" fill="#059669"/>
+  <text x="116" y="99" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#0F172A">140°C Steam &amp; Leather Care</text>
+  <text x="116" y="116" font-family="system-ui, sans-serif" font-size="11" fill="#64748B">Factory matte, zero greasy shine</text>
+</svg>

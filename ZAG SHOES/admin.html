@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOLD OUT — Admin Dashboard</title>
+    <meta name="description" content="SOLD OUT Admin Dashboard — Manage products and analytics.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Oswald:wght@400;500;600;700&family=Orbitron:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/regular/style.css">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <!-- Toast container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Modal overlay -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal" id="modalContent">
+            <!-- Filled by JS -->
+        </div>
+    </div>
+
+    <div class="admin-layout">
+        <!-- ========== SIDEBAR ========== -->
+        <aside class="sidebar">
+            <div class="sidebar-logo">
+                <h1>SOLD OUT</h1>
+                <span>Admin Panel</span>
+            </div>
+
+            <nav class="sidebar-nav">
+                <div class="nav-section-label">Main</div>
+                <button class="nav-item active" data-view="dashboard" id="nav-dashboard">
+                    <i class="ph ph-squares-four"></i>
+                    Dashboard
+                </button>
+                <button class="nav-item" data-view="products" id="nav-products">
+                    <i class="ph ph-sneaker"></i>
+                    Products
+                </button>
+                <button class="nav-item" data-view="categories" id="nav-categories">
+                    <i class="ph ph-tag"></i>
+                    Categories
+                </button>
+
+                <div class="nav-divider"></div>
+                <div class="nav-section-label">Insights</div>
+                <button class="nav-item" data-view="analytics" id="nav-analytics">
+                    <i class="ph ph-chart-line-up"></i>
+                    Analytics
+                </button>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="sidebar-user">
+                    <div class="user-avatar" id="sidebarAvatar">SO</div>
+                    <div class="user-info">
+                        <div class="user-name" id="sidebarName">SOLD OUT Admin</div>
+                        <div class="user-role" id="sidebarRole">Super Admin</div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- ========== MAIN CONTENT ========== -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="admin-header">
+                <div class="header-left">
+                    <h2 id="headerTitle">Dashboard</h2>
+                    <div class="header-breadcrumb">
+                        Admin <span>/</span> <span id="headerBreadcrumb">Dashboard</span>
+                    </div>
+                </div>
+                <div class="header-right">
+                    <button class="header-action" title="Notifications">
+                        <i class="ph ph-bell"></i>
+                        <span class="badge"></span>
+                    </button>
+                    <button class="header-action" title="Settings">
+                        <i class="ph ph-gear-six"></i>
+                    </button>
+                    <button class="logout-btn" id="logoutBtn" title="Log Out">
+                        <i class="ph ph-sign-out"></i>
+                        Logout
+                    </button>
+                </div>
+            </header>
+
+            <!-- Content Area -->
+            <div class="content-area">
+
+                <!-- ==================== DASHBOARD VIEW ==================== -->
+                <div class="admin-view active" id="view-dashboard">
+                    <!-- KPI Cards -->
+                    <div class="kpi-grid">
+                        <div class="kpi-card">
+                            <div class="kpi-header">
+                                <div class="kpi-icon revenue"><i class="ph ph-sneaker"></i></div>
+                                <div class="kpi-trend up"><i class="ph ph-check-circle"></i> Live</div>
+                            </div>
+                            <div class="kpi-value" id="kpiTotalProducts">10</div>
+                            <div class="kpi-label">Total Products</div>
+                        </div>
+                        <div class="kpi-card">
+                            <div class="kpi-header">
+                                <div class="kpi-icon orders"><i class="ph ph-stack"></i></div>
+                                <div class="kpi-trend up"><i class="ph ph-trend-up"></i> Units</div>
+                            </div>
+                            <div class="kpi-value" id="kpiTotalStock">277</div>
+                            <div class="kpi-label">Units In Stock</div>
+                        </div>
+                        <div class="kpi-card">
+                            <div class="kpi-header">
+                                <div class="kpi-icon customers"><i class="ph ph-warning"></i></div>
+                                <div class="kpi-trend down"><i class="ph ph-bell-ringing"></i> Alert</div>
+                            </div>
+                            <div class="kpi-value" id="kpiLowStock">3</div>
+                            <div class="kpi-label">Low / Out of Stock</div>
+                        </div>
+                        <div class="kpi-card">
+                            <div class="kpi-header">
+                                <div class="kpi-icon conversion"><i class="ph ph-whatsapp-logo"></i></div>
+                                <div class="kpi-trend up"><i class="ph ph-chat-circle-dots"></i> Direct</div>
+                            </div>
+                            <div class="kpi-value">WhatsApp</div>
+                            <div class="kpi-label">Order Channel</div>
+                        </div>
+                    </div>
+
+                    <!-- Dashboard Grid -->
+                    <div class="dashboard-grid">
+                        <!-- Product Inventory Overview -->
+                        <div class="glass-panel">
+                            <div class="panel-header">
+                                <h3>Inventory Overview</h3>
+                                <button class="btn btn-ghost btn-sm" onclick="switchView('products')">View All</button>
+                            </div>
+                            <div class="panel-body" style="padding: 0;">
+                                <table class="data-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Product</th>
+                                            <th>Price</th>
+                                            <th>Stock</th>
+                                            <th>Status</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="dashboardProductsBody">
+                                        <!-- Filled by JS -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <!-- Quick Actions -->
+                        <div class="glass-panel">
+                            <div class="panel-header">
+                                <h3>Quick Actions</h3>
+                            </div>
+                            <div class="panel-body">
+                                <div class="quick-actions">
+                                    <button class="quick-action-card" onclick="openAddProductModal()">
+                                        <i class="ph ph-plus-circle"></i>
+                                        <span>Add Product</span>
+                                    </button>
+                                    <button class="quick-action-card" onclick="openAddCategoryModal()">
+                                        <i class="ph ph-tag"></i>
+                                        <span>New Category</span>
+                                    </button>
+                                    <button class="quick-action-card" onclick="switchView('products')">
+                                        <i class="ph ph-sneaker"></i>
+                                        <span>Manage Products</span>
+                                    </button>
+                                    <button class="quick-action-card" onclick="switchView('categories')">
+                                        <i class="ph ph-folders"></i>
+                                        <span>Categories</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ==================== PRODUCTS VIEW ==================== -->
+                <div class="admin-view" id="view-products">
+                    <div class="glass-panel">
+                        <div class="panel-header">
+                            <div style="display:flex; align-items:center; gap:16px;">
+                                <h3>All Products</h3>
+                                <div class="search-bar">
+                                    <i class="ph ph-magnifying-glass"></i>
+                                    <input type="text" placeholder="Search products..." id="productSearch">
+                                </div>
+                            </div>
+                            <div class="panel-actions">
+                                <button class="btn btn-primary" onclick="openAddProductModal()">
+                                    <i class="ph ph-plus"></i> Add Product
+                                </button>
+                            </div>
+                        </div>
+                        <div class="panel-body" style="padding: 0;">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Product</th>
+                                        <th>Category</th>
+                                        <th>Price</th>
+                                        <th>Stock</th>
+                                        <th>Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="productsBody">
+                                    <!-- Filled by JS -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ==================== CATEGORIES VIEW ==================== -->
+                <div class="admin-view" id="view-categories">
+                    <div class="glass-panel">
+                        <div class="panel-header">
+                            <div style="display:flex; align-items:center; gap:16px;">
+                                <h3>All Categories</h3>
+                                <div class="search-bar">
+                                    <i class="ph ph-magnifying-glass"></i>
+                                    <input type="text" placeholder="Search categories..." id="categorySearch">
+                                </div>
+                            </div>
+                            <div class="panel-actions">
+                                <button class="btn btn-primary" onclick="openAddCategoryModal()">
+                                    <i class="ph ph-plus"></i> Add Category
+                                </button>
+                            </div>
+                        </div>
+                        <div class="panel-body" style="padding: 0;">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Category</th>
+                                        <th>Description</th>
+                                        <th>Products</th>
+                                        <th>Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="categoriesBody">
+                                    <!-- Filled by JS -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ==================== ANALYTICS VIEW ==================== -->
+                <div class="admin-view" id="view-analytics">
+                    <!-- Revenue KPIs -->
+                    <div class="kpi-grid" style="margin-bottom: 24px;">
+                        <div class="kpi-card">
+                            <div class="kpi-header">
+                                <div class="kpi-icon revenue"><i class="ph ph-currency-inr"></i></div>
+                                <div class="kpi-trend up"><i class="ph ph-trend-up"></i> 18.2%</div>
+                            </div>
+                            <div class="kpi-value">₹10,56,550</div>
+                            <div class="kpi-label">This Month</div>
+                        </div>
+                        <div class="kpi-card">
+                            <div class="kpi-header">
+                                <div class="kpi-icon orders"><i class="ph ph-receipt"></i></div>
+                                <div class="kpi-trend up"><i class="ph ph-trend-up"></i> 4.7%</div>
+                            </div>
+                            <div class="kpi-value">₹3,299</div>
+                            <div class="kpi-label">Avg. Order Value</div>
+                        </div>
+                        <div class="kpi-card">
+                            <div class="kpi-header">
+                                <div class="kpi-icon customers"><i class="ph ph-arrows-clockwise"></i></div>
+                                <div class="kpi-trend up"><i class="ph ph-trend-up"></i> 2.1%</div>
+                            </div>
+                            <div class="kpi-value">24.8%</div>
+                            <div class="kpi-label">Return Rate</div>
+                        </div>
+                        <div class="kpi-card">
+                            <div class="kpi-header">
+                                <div class="kpi-icon conversion"><i class="ph ph-eye"></i></div>
+                                <div class="kpi-trend up"><i class="ph ph-trend-up"></i> 9.3%</div>
+                            </div>
+                            <div class="kpi-value">28,490</div>
+                            <div class="kpi-label">Page Views</div>
+                        </div>
+                    </div>
+
+                    <div class="analytics-grid">
+                        <!-- Revenue Chart -->
+                        <div class="glass-panel">
+                            <div class="panel-header">
+                                <h3>Revenue Overview</h3>
+                                <div class="filter-tabs">
+                                    <button class="filter-tab active">7D</button>
+                                    <button class="filter-tab">30D</button>
+                                    <button class="filter-tab">90D</button>
+                                </div>
+                            </div>
+                            <div class="panel-body">
+                                <div class="mini-chart" id="revenueChart">
+                                    <!-- Bars filled by JS -->
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Top Products -->
+                        <div class="glass-panel">
+                            <div class="panel-header">
+                                <h3>Top Products</h3>
+                            </div>
+                            <div class="panel-body">
+                                <div class="top-products-list" id="topProductsList">
+                                    <!-- Filled by JS -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Traffic Sources -->
+                    <div class="glass-panel" style="margin-top: 24px;">
+                        <div class="panel-header">
+                            <h3>Traffic Sources</h3>
+                        </div>
+                        <div class="panel-body">
+                            <div class="traffic-list" id="trafficList">
+                                <!-- Filled by JS -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="env.config.js"></script>
+    <script src="supabase-config.js"></script>
+    <script src="admin.js"></script>
+</body>
+</html>

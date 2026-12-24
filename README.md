@@ -96,7 +96,7 @@ app/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/jazeeljazz9789/my-development-projects.git
+git clone -b mohalla https://github.com/jazeeljazz9789/my-development-projects.git
 cd my-development-projects
 ```
 

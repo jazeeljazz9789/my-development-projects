@@ -1,0 +1,30 @@
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+env.config.js
+
+# Dependencies
+node_modules/
+
+# Build / cache / logs
+dist/
+build/
+.cache/
+*.log
+npm-debug.log*
+
+# Private keys & certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo

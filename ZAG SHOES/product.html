@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details | SOLD OUT</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container navbar-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-main">SOLD OUT</div>
+            </a>
+
+            <nav class="nav-links">
+                <a href="index.html">HOME</a>
+                <a href="shoe-models.html">SHOE MODELS</a>
+                <a href="about.html">ABOUT US</a>
+                <a href="contact.html">CONTACT US</a>
+            </nav>
+
+            <div class="nav-icons">
+                <a href="#" aria-label="Search" data-action="search"><i class="ph ph-magnifying-glass"></i></a>
+                <a href="admin-login.html" aria-label="Admin Account" title="Admin Login"><i class="ph ph-user"></i></a>
+                <a href="#" aria-label="Wishlist" data-action="wishlist"><i class="ph ph-heart"></i></a>
+                <a href="#" aria-label="Cart" class="cart-icon" data-action="cart">
+                    <i class="ph ph-shopping-bag"></i>
+                    <span class="cart-badge">0</span>
+                </a>
+                <button type="button" class="mobile-menu-btn" aria-label="Menu">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="mobile-nav">
+            <a href="index.html">HOME</a>
+            <a href="shoe-models.html">SHOE MODELS</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="contact.html">CONTACT US</a>
+        </div>
+    </header>
+
+    <main class="pdp-main">
+        <div class="container">
+            <!-- Breadcrumb & Back -->
+            <div class="pdp-breadcrumb-row">
+                <nav class="pdp-breadcrumb" aria-label="Breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span>/</span>
+                    <a href="category.html?type=all" id="pdpBreadcrumbCat">All Footwear</a>
+                    <span>/</span>
+                    <span id="pdpBreadcrumbName">Product</span>
+                </nav>
+                <a href="category.html?type=all" class="pdp-back-link" id="pdpBackLink">
+                    <i class="ph ph-arrow-left" aria-hidden="true"></i>
+                    <span>Back to Catalog</span>
+                </a>
+            </div>
+
+            <!-- 2-Column Product Showcase -->
+            <div class="pdp-grid">
+                <!-- Gallery Column -->
+                <div class="pdp-gallery">
+                    <div class="pdp-main-media">
+                        <span class="pdp-badge-pill" id="pdpBadge">Just In</span>
+                        <img src="" alt="" id="pdpMainImg">
+                    </div>
+                </div>
+
+                <!-- Purchase & Specs Column -->
+                <div class="pdp-details">
+                    <p class="pdp-category-label" id="pdpCategory">Men's Footwear</p>
+                    <h1 class="pdp-title" id="pdpTitle">Loading Sneaker...</h1>
+
+                    <div class="pdp-price-block">
+                        <div class="pdp-price" id="pdpPrice">₹0</div>
+                        <p class="pdp-tax-note">incl. of all taxes · Free delivery on orders over ₹2,999</p>
+                    </div>
+
+                    <!-- Swatches if present -->
+                    <div class="pdp-swatches-wrap" id="pdpSwatchesWrap" hidden>
+                        <span class="pdp-section-label">Available Finishes</span>
+                        <div class="pdp-swatches" id="pdpSwatches"></div>
+                    </div>
+
+                    <!-- UK Size Picker -->
+                    <div class="pdp-sizes-section">
+                        <div class="pdp-sizes-header">
+                            <span class="pdp-section-label">Select Size</span>
+                            <button type="button" class="pdp-size-guide-btn" data-info="size-guide">
+                                <i class="ph ph-ruler" aria-hidden="true"></i> Size Guide
+                            </button>
+                        </div>
+                        <div class="pdp-size-grid" id="pdpSizeGrid">
+                            <button type="button" class="pdp-size-btn" data-size="UK 6" aria-pressed="false">UK 6</button>
+                            <button type="button" class="pdp-size-btn" data-size="UK 7" aria-pressed="false">UK 7</button>
+                            <button type="button" class="pdp-size-btn" data-size="UK 8" aria-pressed="true">UK 8</button>
+                            <button type="button" class="pdp-size-btn" data-size="UK 9" aria-pressed="false">UK 9</button>
+                            <button type="button" class="pdp-size-btn" data-size="UK 10" aria-pressed="false">UK 10</button>
+                            <button type="button" class="pdp-size-btn" data-size="UK 11" aria-pressed="false">UK 11</button>
+                            <button type="button" class="pdp-size-btn" data-size="UK 12" aria-pressed="false">UK 12</button>
+                        </div>
+                    </div>
+
+                    <!-- CTA Buttons -->
+                    <div class="pdp-actions">
+                        <button type="button" class="pdp-btn-bag" id="pdpAddBagBtn">Add to Bag</button>
+                        <button type="button" class="pdp-btn-wa" id="pdpWhatsAppBtn">
+                            <i class="ph ph-whatsapp-logo" style="font-size:1.2rem;" aria-hidden="true"></i>
+                            <span>Order Now on WhatsApp</span>
+                        </button>
+                        <button type="button" class="pdp-btn-wish" id="pdpWishlistBtn">
+                            <i class="ph ph-heart" aria-hidden="true"></i>
+                            <span id="pdpWishLabel">Favourite</span>
+                        </button>
+                    </div>
+
+                    <!-- Description & Meta Details -->
+                    <div class="pdp-description-block">
+                        <p class="pdp-desc" id="pdpDesc"></p>
+                        <ul class="pdp-meta-list" id="pdpMetaList"></ul>
+                    </div>
+
+                    <!-- Expandable Info Sections -->
+                    <div class="pdp-accordions">
+                        <details class="pdp-accordion" open>
+                            <summary>Free Delivery &amp; Returns</summary>
+                            <div class="pdp-accordion-body">
+                                <p>Free doorstep delivery across India on all orders above ₹2,999. Standard delivery within 2–5 business days. Enjoy 30-day hassle-free exchanges on unworn pairs.</p>
+                            </div>
+                        </details>
+                        <details class="pdp-accordion">
+                            <summary>How WhatsApp Ordering Works</summary>
+                            <div class="pdp-accordion-body">
+                                <p>Tap <strong>Order Now on WhatsApp</strong> or add items to your Bag and check out. Your chosen model, UK size, and price pre-fill into WhatsApp so we can confirm stock and dispatch fast.</p>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Related Products -->
+            <section class="pdp-related">
+                <div class="section-header" style="margin-bottom: 24px;">
+                    <h2 class="section-title">YOU MIGHT ALSO LIKE</h2>
+                    <a href="category.html?type=all" class="view-all">VIEW ALL <i class="ph ph-arrow-right"></i></a>
+                </div>
+                <div id="dynamic-product-grid" class="product-grid"></div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="logo footer-logo">
+                    <div class="logo-main">SOLD OUT</div>
+                </a>
+                <p>Step up your style.<br>Own every step.</p>
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+                    <a href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok"><i class="ph ph-tiktok-logo"></i></a>
+                    <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="ph ph-youtube-logo"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>SHOP</h4>
+                <ul>
+                    <li><a href="category.html?type=new-in">New In</a></li>
+                    <li><a href="shoe-models.html">Shoe Models</a></li>
+                    <li><a href="category.html?type=sneakers">Sneakers</a></li>
+                    <li><a href="category.html?type=sports">Sports</a></li>
+                    <li><a href="category.html?type=formal">Formal</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>CUSTOMER CARE</h4>
+                <ul>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="#" data-info="shipping">Shipping &amp; Delivery</a></li>
+                    <li><a href="#" data-info="returns">Returns &amp; Exchanges</a></li>
+                    <li><a href="#" data-info="size-guide">Size Guide</a></li>
+                    <li><a href="#" data-info="track">Track Order</a></li>
+                    <li><a href="#" data-info="faq">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>COMPANY</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="#" data-info="stores">Our Stores</a></li>
+                    <li><a href="admin-login.html">Store Admin</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>HELP</h4>
+                <ul>
+                    <li><a href="#" data-info="faq">Help &amp; FAQ</a></li>
+                    <li><a href="#" data-info="payment">Payment Options</a></li>
+                    <li><a href="category.html?type=all">Browse Catalog</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 SOLD OUT FOOTWEAR. All rights reserved.</p>
+            <div class="payment-icons">
+                <i class="ph ph-credit-card"></i>
+                <i class="ph ph-paypal-logo"></i>
+                <i class="ph ph-apple-logo"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="env.config.js"></script>
+    <script src="supabase-config.js"></script>
+    <script src="script.js"></script>
+    <script src="product.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "name": "sold-out",
+  "version": "1.0.0",
+  "description": "SOLD OUT — Responsive streetwear footwear e-commerce storefront and Supabase-powered admin panel.",
+  "main": "script.js",
+  "scripts": {
+    "dev": "npx serve",
+    "check": "node --check script.js && node --check category.js && node --check product.js && node --check shoe-models.js && node --check about.js && node --check contact.js && node --check admin.js && node --check supabase-config.js",
+    "test": "npm run check"
+  },
+  "keywords": [
+    "ecommerce",
+    "footwear",
+    "supabase",
+    "html5-canvas",
+    "vanilla-js"
+  ],
+  "author": "",
+  "license": "MIT"
+}

@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOLD OUT | Premium Men's Footwear</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Phosphor Icons for modern, clean icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container navbar-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-main">SOLD OUT</div>
+            </a>
+
+            <nav class="nav-links">
+                <a href="index.html" aria-current="page">HOME</a>
+                <a href="shoe-models.html">SHOE MODELS</a>
+                <a href="about.html">ABOUT US</a>
+                <a href="contact.html">CONTACT US</a>
+            </nav>
+
+            <div class="nav-icons">
+                <a href="#" aria-label="Search" data-action="search"><i class="ph ph-magnifying-glass"></i></a>
+                <a href="admin-login.html" aria-label="Admin Account" title="Admin Login"><i class="ph ph-user"></i></a>
+                <a href="#" aria-label="Wishlist" data-action="wishlist"><i class="ph ph-heart"></i></a>
+                <a href="#" aria-label="Cart" class="cart-icon" data-action="cart">
+                    <i class="ph ph-shopping-bag"></i>
+                    <span class="cart-badge">0</span>
+                </a>
+                <button type="button" class="mobile-menu-btn" aria-label="Menu">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="mobile-nav">
+            <a href="index.html" aria-current="page">HOME</a>
+            <a href="shoe-models.html">SHOE MODELS</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="contact.html">CONTACT US</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="top" class="hero">
+        <div class="hero-bg">
+            <video class="hero-video" autoplay muted loop playsinline preload="auto"
+                poster="Nike_P-6000_sneaker.webp?v=5" aria-label="Hero banner sneaker video">
+                <source src="video_4k_enhanced.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="container hero-content">
+            <span class="hero-label">New Collection · Men&apos;s Edition</span>
+            <h1 class="hero-title">SOLD OUT<br><span class="soldout-gradient">SHOE STORE</span></h1>
+            <p class="hero-desc">Your Ultimate Shoe Therapist.</p>
+            <div class="hero-buttons">
+                <a href="shoe-models.html" class="btn btn-primary">VIEW SHOE MODELS</a>
+                <a href="category.html?type=all" class="btn btn-outline">EXPLORE COLLECTION</a>
+            </div>
+        </div>
+    </section>
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container features-inner">
+            <div class="feature-item">
+                <i class="ph ph-truck"></i>
+                <div>
+                    <h4>FREE SHIPPING</h4>
+                    <p>On orders over ₹2,999</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <i class="ph ph-arrows-clockwise"></i>
+                <div>
+                    <h4>EASY RETURNS</h4>
+                    <p>30-day hassle free returns</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <i class="ph ph-shield-check"></i>
+                <div>
+                    <h4>SECURE PAYMENT</h4>
+                    <p>100% secure checkout</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <i class="ph ph-headset"></i>
+                <div>
+                    <h4>CUSTOMER SUPPORT</h4>
+                    <p>We're here to help</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shop By Category -->
+    <section class="categories section-padding">
+        <div class="container">
+            <h2 class="section-title">SHOP BY CATEGORY</h2>
+            <div class="category-grid">
+                <!-- Changed to 4 items for better alignment after removing women/kids -->
+                <a href="category.html?type=sneakers" class="category-card">
+                    <img src="SHOES/SNEAKERS.jpeg" alt="Sneakers">
+                    <div class="category-overlay">
+                        <h3>SNEAKERS</h3>
+                        <span>SHOP NOW</span>
+                    </div>
+                </a>
+                <a href="category.html?type=sports" class="category-card">
+                    <img src="SHOES/SPORTS.jpeg" alt="Sports">
+                    <div class="category-overlay">
+                        <h3>SPORTS</h3>
+                        <span>SHOP NOW</span>
+                    </div>
+                </a>
+                <a href="category.html?type=casual" class="category-card">
+                    <img src="SHOES/CASUAL.jpeg" alt="Casual">
+                    <div class="category-overlay">
+                        <h3>CASUAL</h3>
+                        <span>SHOP NOW</span>
+                    </div>
+                </a>
+                <a href="category.html?type=formal" class="category-card">
+                    <img src="SHOES/FORMAL.jpeg" alt="Formal">
+                    <div class="category-overlay">
+                        <h3>FORMAL</h3>
+                        <span>SHOP NOW</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Sellers -->
+    <section class="best-sellers section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">BEST SELLERS</h2>
+                <a href="category.html?type=all" class="view-all">VIEW ALL <i class="ph ph-arrow-right"></i></a>
+            </div>
+
+            <div class="product-grid-wrapper" style="position: relative;">
+                <button type="button" class="scroll-arrow left-arrow" aria-label="Previous best seller"><i class="ph ph-caret-left" aria-hidden="true"></i></button>
+                <div class="product-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <div class="product-img">
+                            <button type="button" class="wishlist-btn" aria-label="Save Air Jordan 1 Retro High OG"><i
+                                    class="ph ph-heart"></i></button>
+                            <div class="card-swatches"><span class="card-swatch-dot"
+                                    style="background:#111;"></span><span class="card-swatch-dot"
+                                    style="background:#888;"></span><span class="card-swatch-dot"
+                                    style="background:#dc2626;"></span></div>
+                            <img src="SHOES/product/WhatsApp Image 2026-09-21 at 9.11.59 PM.jpeg"
+                                alt="Air Jordan 1 Retro High OG">
+                        </div>
+                        <div class="product-info">
+                            <div class="card-title-row">
+                                <h4 class="product-name">Air Jordan 1 Retro High OG</h4>
+                                <p class="product-price">₹14,495</p>
+                            </div>
+                            <p class="product-subtitle">Sneakers Shoes</p>
+                            <div class="card-size-header"><span class="card-size-label">Select Size</span><button
+                                    type="button" class="card-size-guide" data-info="size-guide"><i
+                                        class="ph ph-ruler"></i> Size Guide</button></div>
+                            <div class="card-sizes"><button type="button" class="card-size-btn"
+                                    data-card-size="EU 40">40</button><button type="button" class="card-size-btn"
+                                    data-card-size="EU 41">41</button><button type="button" class="card-size-btn active"
+                                    data-card-size="EU 42">42</button><button type="button" class="card-size-btn"
+                                    data-card-size="EU 43">43</button><button type="button" class="card-size-btn"
+                                    data-card-size="EU 44">44</button></div>
+                            <button type="button" class="card-add-btn"><i class="ph ph-shopping-bag"></i><span>Add to
+                                    cart</span></button>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <div class="product-img">
+                            <button type="button" class="wishlist-btn" aria-label="Save Nike Air Max 270"><i
+                                    class="ph ph-heart"></i></button>
+                            <div class="card-swatches"><span class="card-swatch-dot"
+                                    style="background:#333;"></span><span class="card-swatch-dot"
+                                    style="background:#0d47a1;"></span><span class="card-swatch-dot"
+                                    style="background:#2e7d32;"></span></div>
+                            <img src="SHOES/product/WhatsApp Image 2026-09-21 at 9.12.00 PM (1).jpeg"
+                                alt="Nike Air Max 270">
+                        </div>
+                        <div class="product-info">
+                            <div class="card-title-row">
+                                <h4 class="product-name">Nike Air Max 270</h4>
+                                <p class="product-price">₹12,995</p>
+                            </div>
+                            <p class="product-subtitle">Sneakers Shoes</p>
+                            <div class="card-size-header"><span class="card-size-label">Select Size</span><button
+                                    type="button" class="card-size-guide" data-info="size-guide"><i
+                                        class="ph ph-ruler"></i> Size Guide</button></div>
+                            <div class="card-sizes"><button type="button" class="card-size-btn"
+                                    data-card-size="EU 40">40</button><button type="button" class="card-size-btn"
+                                    data-card-size="EU 41">41</button><button type="button" class="card-size-btn active"
+                                    data-card-size="EU 42">42</button><button type="button" class="card-size-btn"
+                                    data-card-size="EU 43">43</button><button type="button" class="card-size-btn"
+                                    data-card-size="EU 44">44</button></div>
+                            <button type="button" class="card-add-btn"><i class="ph ph-shopping-bag"></i><span>Add to
+                                    cart</span></button>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <div class="product-img">
+                            <button type="button" class="wishlist-btn" aria-label="Save Adidas Ultraboost 1.0"><i
+                                    class="ph ph-heart"></i></button>
+                            <div class="card-swatches"><span class="card-swatch-dot"
+                                    style="background:#000;"></span><span class="card-swatch-dot"
+                                    style="background:#fff;"></span></div>
+                            <img src="SHOES/product/WhatsApp Image 2026-09-21 at 9.11.59 PM.jpeg"
+                                alt="Adidas Ultraboost 1.0">
+                        </div>
+                        <div class="product-info">
+                            <div class="card-title-row">
+                                <h4 class="product-name">Adidas Ultraboost 1.0</h4>
+                                <p class="product-price">₹15,495</p>
+                            </div>
+                            <p class="product-subtitle">Sports Shoes</p>
+                            <div class="card-size-header"><span class="card-size-label">Select Size</span><button
+                                    type="button" class="card-size-guide" data-info="size-guide"><i
+                                        class="ph ph-ruler"></i> Size Guide</button></div>
+                            <div class="card-sizes"><button type="button" class="card-size-btn"
+                                    data-card-size="EU 40">40</button><button type="button" class="card-size-btn"
+                                    data-card-size="EU 41">41</button><button type="button" class="card-size-btn active"
+                                    data-card-size="EU 42">42</button><button type="button" class="card-size-btn"
+                                    data-card-size="EU 43">43</button><button type="button" class="card-size-btn"
+                                    data-card-size="EU 44">44</button></div>
+                            <button type="button" class="card-add-btn"><i class="ph ph-shopping-bag"></i><span>Add to
+                                    cart</span></button>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="product-card">
+                        <div class="product-img">
+                            <button type="button" class="wishlist-btn" aria-label="Save New Balance 9060"><i
+                                    class="ph ph-heart"></i></button>
+                            <div class="card-swatches"><span class="card-swatch-dot"
+                                    style="background:#3e2723;"></span><span class="card-swatch-dot"
+                                    style="background:#5d4037;"></span></div>
+                            <img src="SHOES/product/WhatsApp Image 2026-09-21 at 9.12.00 PM (1).jpeg"
+                                alt="New Balance 9060">
+                        </div>
+                        <div class="product-info">
+                            <div class="card-title-row">
+                                <h4 class="product-name">New Balance 9060</h4>
+                                <p class="product-price">₹12,995</p>
+                            </div>
+                            <p class="product-subtitle">Casual Shoes</p>
+                            <div class="card-size-header"><span class="card-size-label">Select Size</span><button
+                                    type="button" class="card-size-guide" data-info="size-guide"><i
+                                        class="ph ph-ruler"></i> Size Guide</button></div>
+                            <div class="card-sizes"><button type="button" class="card-size-btn"
+                                    data-card-size="EU 40">40</button><button type="button" class="card-size-btn"
+                                    data-card-size="EU 41">41</button><button type="button" class="card-size-btn active"
+                                    data-card-size="EU 42">42</button><button type="button" class="card-size-btn"
+                                    data-card-size="EU 43">43</button><button type="button" class="card-size-btn"
+                                    data-card-size="EU 44">44</button></div>
+                            <button type="button" class="card-add-btn"><i class="ph ph-shopping-bag"></i><span>Add to
+                                    cart</span></button>
+                        </div>
+                    </div>
+
+                    <!-- Product 5 -->
+                    <div class="product-card">
+                        <div class="product-img">
+                            <button type="button" class="wishlist-btn" aria-label="Save Converse Chuck 70 Hi"><i
+                                    class="ph ph-heart"></i></button>
+                            <div class="card-swatches"><span class="card-swatch-dot"
+                                    style="background:#000;"></span><span class="card-swatch-dot"
+                                    style="background:#f5f5dc;"></span></div>
+                            <img src="SHOES/product/WhatsApp Image 2026-09-21 at 9.12.00 PM (2).jpeg"
+                                alt="Converse Chuck 70 Hi">
+                        </div>
+                        <div class="product-info">
+                            <div class="card-title-row">
+                                <h4 class="product-name">Converse Chuck 70 Hi</h4>
+                                <p class="product-price">₹7,995</p>
+                            </div>
+                            <p class="product-subtitle">Casual Shoes</p>
+                            <div class="card-size-header"><span class="card-size-label">Select Size</span><button
+                                    type="button" class="card-size-guide" data-info="size-guide"><i
+                                        class="ph ph-ruler"></i> Size Guide</button></div>
+                            <div class="card-sizes"><button type="button" class="card-size-btn"
+                                    data-card-size="EU 40">40</button><button type="button" class="card-size-btn"
+                                    data-card-size="EU 41">41</button><button type="button" class="card-size-btn active"
+                                    data-card-size="EU 42">42</button><button type="button" class="card-size-btn"
+                                    data-card-size="EU 43">43</button><button type="button" class="card-size-btn"
+                                    data-card-size="EU 44">44</button></div>
+                            <button type="button" class="card-add-btn"><i class="ph ph-shopping-bag"></i><span>Add to
+                                    cart</span></button>
+                        </div>
+                    </div>
+
+                    <!-- Product 6 -->
+                    <div class="product-card">
+                        <div class="product-img">
+                            <button type="button" class="wishlist-btn" aria-label="Save Vans Old Skool"><i
+                                    class="ph ph-heart"></i></button>
+                            <div class="card-swatches"><span class="card-swatch-dot"
+                                    style="background:#111;"></span><span class="card-swatch-dot"
+                                    style="background:#777;"></span></div>
+                            <img src="SHOES/product/WhatsApp Image 2026-09-21 at 9.12.00 PM.jpeg" alt="Vans Old Skool">
+                        </div>
+                        <div class="product-info">
+                            <div class="card-title-row">
+                                <h4 class="product-name">Vans Old Skool</h4>
+                                <p class="product-price">₹5,995</p>
+                            </div>
+                            <p class="product-subtitle">Casual Shoes</p>
+                            <div class="card-size-header"><span class="card-size-label">Select Size</span><button
+                                    type="button" class="card-size-guide" data-info="size-guide"><i
+                                        class="ph ph-ruler"></i> Size Guide</button></div>
+                            <div class="card-sizes"><button type="button" class="card-size-btn"
+                                    data-card-size="EU 40">40</button><button type="button" class="card-size-btn"
+                                    data-card-size="EU 41">41</button><button type="button" class="card-size-btn active"
+                                    data-card-size="EU 42">42</button><button type="button" class="card-size-btn"
+                                    data-card-size="EU 43">43</button><button type="button" class="card-size-btn"
+                                    data-card-size="EU 44">44</button></div>
+                            <button type="button" class="card-add-btn"><i class="ph ph-shopping-bag"></i><span>Add to
+                                    cart</span></button>
+                        </div>
+                    </div>
+
+                    <!-- Product 7 -->
+                    <div class="product-card">
+                        <div class="product-img">
+                            <button type="button" class="wishlist-btn" aria-label="Save Nike Dunk Low"><i
+                                    class="ph ph-heart"></i></button>
+                            <div class="card-swatches"><span class="card-swatch-dot"
+                                    style="background:#eee;"></span><span class="card-swatch-dot"
+                                    style="background:#000;"></span></div>
+                            <img src="SHOES/product/WhatsApp Image 2026-09-21 at 9.11.59 PM.jpeg" alt="Nike Dunk Low">
+                        </div>
+                        <div class="product-info">
+                            <div class="card-title-row">
+                                <h4 class="product-name">Nike Dunk Low</h4>
+                                <p class="product-price">₹9,495</p>
+                            </div>
+                            <p class="product-subtitle">Sneakers Shoes</p>
+                            <div class="card-size-header"><span class="card-size-label">Select Size</span><button
+                                    type="button" class="card-size-guide" data-info="size-guide"><i
+                                        class="ph ph-ruler"></i> Size Guide</button></div>
+                            <div class="card-sizes"><button type="button" class="card-size-btn"
+                                    data-card-size="EU 40">40</button><button type="button" class="card-size-btn"
+                                    data-card-size="EU 41">41</button><button type="button" class="card-size-btn active"
+                                    data-card-size="EU 42">42</button><button type="button" class="card-size-btn"
+                                    data-card-size="EU 43">43</button><button type="button" class="card-size-btn"
+                                    data-card-size="EU 44">44</button></div>
+                            <button type="button" class="card-add-btn"><i class="ph ph-shopping-bag"></i><span>Add to
+                                    cart</span></button>
+                        </div>
+                    </div>
+
+                    <!-- Product 8 -->
+                    <div class="product-card">
+                        <div class="product-img">
+                            <button type="button" class="wishlist-btn" aria-label="Save Adidas Samba OG"><i
+                                    class="ph ph-heart"></i></button>
+                            <div class="card-swatches"><span class="card-swatch-dot"
+                                    style="background:#fff;"></span><span class="card-swatch-dot"
+                                    style="background:#111;"></span></div>
+                            <img src="SHOES/product/WhatsApp Image 2026-09-21 at 9.12.00 PM (1).jpeg"
+                                alt="Adidas Samba OG">
+                        </div>
+                        <div class="product-info">
+                            <div class="card-title-row">
+                                <h4 class="product-name">Adidas Samba OG</h4>
+                                <p class="product-price">₹8,495</p>
+                            </div>
+                            <p class="product-subtitle">Casual Shoes</p>
+                            <div class="card-size-header"><span class="card-size-label">Select Size</span><button
+                                    type="button" class="card-size-guide" data-info="size-guide"><i
+                                        class="ph ph-ruler"></i> Size Guide</button></div>
+                            <div class="card-sizes"><button type="button" class="card-size-btn"
+                                    data-card-size="EU 40">40</button><button type="button" class="card-size-btn"
+                                    data-card-size="EU 41">41</button><button type="button" class="card-size-btn active"
+                                    data-card-size="EU 42">42</button><button type="button" class="card-size-btn"
+                                    data-card-size="EU 43">43</button><button type="button" class="card-size-btn"
+                                    data-card-size="EU 44">44</button></div>
+                            <button type="button" class="card-add-btn"><i class="ph ph-shopping-bag"></i><span>Add to
+                                    cart</span></button>
+                        </div>
+                    </div>
+
+                    <!-- Product 9 -->
+                    <div class="product-card">
+                        <div class="product-img">
+                            <button type="button" class="wishlist-btn" aria-label="Save Puma RS-X"><i
+                                    class="ph ph-heart"></i></button>
+                            <div class="card-swatches"><span class="card-swatch-dot"
+                                    style="background:#e53935;"></span><span class="card-swatch-dot"
+                                    style="background:#000;"></span></div>
+                            <img src="SHOES/product/WhatsApp Image 2026-09-21 at 9.12.00 PM (2).jpeg" alt="Puma RS-X">
+                        </div>
+                        <div class="product-info">
+                            <div class="card-title-row">
+                                <h4 class="product-name">Puma RS-X</h4>
+                                <p class="product-price">₹9,995</p>
+                            </div>
+                            <p class="product-subtitle">Sports Shoes</p>
+                            <div class="card-size-header"><span class="card-size-label">Select Size</span><button
+                                    type="button" class="card-size-guide" data-info="size-guide"><i
+                                        class="ph ph-ruler"></i> Size Guide</button></div>
+                            <div class="card-sizes"><button type="button" class="card-size-btn"
+                                    data-card-size="EU 40">40</button><button type="button" class="card-size-btn"
+                                    data-card-size="EU 41">41</button><button type="button" class="card-size-btn active"
+                                    data-card-size="EU 42">42</button><button type="button" class="card-size-btn"
+                                    data-card-size="EU 43">43</button><button type="button" class="card-size-btn"
+                                    data-card-size="EU 44">44</button></div>
+                            <button type="button" class="card-add-btn"><i class="ph ph-shopping-bag"></i><span>Add to
+                                    cart</span></button>
+                        </div>
+                    </div>
+
+                    <!-- Product 10 -->
+                    <div class="product-card">
+                        <div class="product-img">
+                            <button type="button" class="wishlist-btn" aria-label="Save Asics Gel-Kayano 14"><i
+                                    class="ph ph-heart"></i></button>
+                            <div class="card-swatches"><span class="card-swatch-dot"
+                                    style="background:#888;"></span><span class="card-swatch-dot"
+                                    style="background:#0047AB;"></span></div>
+                            <img src="SHOES/product/WhatsApp Image 2026-09-21 at 9.12.00 PM.jpeg"
+                                alt="Asics Gel-Kayano 14">
+                        </div>
+                        <div class="product-info">
+                            <div class="card-title-row">
+                                <h4 class="product-name">Asics Gel-Kayano 14</h4>
+                                <p class="product-price">₹12,995</p>
+                            </div>
+                            <p class="product-subtitle">Sports Shoes</p>
+                            <div class="card-size-header"><span class="card-size-label">Select Size</span><button
+                                    type="button" class="card-size-guide" data-info="size-guide"><i
+                                        class="ph ph-ruler"></i> Size Guide</button></div>
+                            <div class="card-sizes"><button type="button" class="card-size-btn"
+                                    data-card-size="EU 40">40</button><button type="button" class="card-size-btn"
+                                    data-card-size="EU 41">41</button><button type="button" class="card-size-btn active"
+                                    data-card-size="EU 42">42</button><button type="button" class="card-size-btn"
+                                    data-card-size="EU 43">43</button><button type="button" class="card-size-btn"
+                                    data-card-size="EU 44">44</button></div>
+                            <button type="button" class="card-add-btn"><i class="ph ph-shopping-bag"></i><span>Add to
+                                    cart</span></button>
+                        </div>
+                    </div>
+                </div>
+                <button type="button" class="scroll-arrow right-arrow" aria-label="Next best seller"><i class="ph ph-caret-right" aria-hidden="true"></i></button>
+            </div>
+
+            <div class="best-sellers-slider" id="bestSellersSlider" aria-label="Swipe shoe slider to browse best sellers">
+                <div class="bs-slider-track" id="bsSliderTrack">
+                    <div class="bs-slider-dots" id="bsSliderDots"></div>
+                    <div class="bs-slider-thumb" id="bsSliderThumb" role="slider" tabindex="0"
+                        aria-label="Hold and swipe shoe left or right to navigate best sellers"
+                        aria-valuemin="0" aria-valuemax="9" aria-valuenow="0">
+                        <svg class="bs-shoe-svg" viewBox="0 0 64 36" width="42" height="24" aria-hidden="true">
+                            <path fill="#0A0A0A" d="M7 24.4 L6.4 14.2 C6.3 12.3 8.1 11.2 9.7 12.2 C12.1 13.7 14.2 15.4 17 15.3 C20 15.2 22.1 11.6 24.4 9.3 C25.6 8.1 27.6 8.6 28.2 10.2 L31.2 12.4 L41.8 18.2 C45.2 19.2 50 19.4 53.8 20.3 C56.5 21 57.6 22.6 57.6 24.4 Z"/>
+                            <path fill="#0A0A0A" d="M6.4 26.2 L57.6 26.2 C57.8 28.5 56.2 30 53.8 30 L9.4 30 C7.2 30 6.1 28.5 6.4 26.2 Z"/>
+                            <path fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" d="M29.6 12.6 L32.2 14.6 M33.2 14.7 L35.8 16.7 M36.8 16.8 L39.4 18.7"/>
+                            <path fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" d="M11 21 C16.5 21.2 21 19 25 15.5"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Arrivals -->
+    <section class="new-arrivals section-padding" id="newArrivals">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <span class="new-arrivals-eyebrow">JUST DROPPED</span>
+                    <h2 class="section-title">NEW ARRIVALS</h2>
+                </div>
+                <a href="category.html?type=new-in" class="view-all">VIEW ALL <i class="ph ph-arrow-right"></i></a>
+            </div>
+
+            <div class="new-arrivals-grid" id="newArrivalsGrid">
+                <!-- Static defaults rendered before live Supabase sync -->
+                <div class="product-card" data-na-index="0">
+                    <div class="product-img">
+                        <button type="button" class="wishlist-btn" aria-label="Save Sold Out Air Classic 90"><i class="ph ph-heart"></i></button>
+                        <div class="card-swatches"><span class="card-swatch-dot" style="background:#F5F5F4;"></span><span class="card-swatch-dot" style="background:#111111;"></span><span class="card-swatch-dot" style="background:#D97706;"></span></div>
+                        <img src="SHOES/models/airmax-white.png" alt="Sold Out Air Classic 90">
+                    </div>
+                    <div class="product-info">
+                        <div class="card-title-row">
+                            <h4 class="product-name">Sold Out Air Classic 90</h4>
+                            <p class="product-price">₹10,495</p>
+                        </div>
+                        <p class="product-subtitle">New Arrival · Casual Shoes</p>
+                        <div class="card-size-header">
+                            <span class="card-size-label">Select Size</span>
+                            <button type="button" class="card-size-guide" data-info="size-guide"><i class="ph ph-ruler"></i> Size Guide</button>
+                        </div>
+                        <div class="card-sizes">
+                            <button type="button" class="card-size-btn" data-card-size="EU 40">40</button>
+                            <button type="button" class="card-size-btn" data-card-size="EU 41">41</button>
+                            <button type="button" class="card-size-btn active" data-card-size="EU 42">42</button>
+                            <button type="button" class="card-size-btn" data-card-size="EU 43">43</button>
+                            <button type="button" class="card-size-btn" data-card-size="EU 44">44</button>
+                        </div>
+                        <button type="button" class="card-add-btn"><i class="ph ph-shopping-bag"></i><span>Add to cart</span></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-na-index="1">
+                    <div class="product-img">
+                        <button type="button" class="wishlist-btn" aria-label="Save Sold Out Air Pulse 270 Crimson"><i class="ph ph-heart"></i></button>
+                        <div class="card-swatches"><span class="card-swatch-dot" style="background:#DC2626;"></span><span class="card-swatch-dot" style="background:#111111;"></span><span class="card-swatch-dot" style="background:#E5E7EB;"></span></div>
+                        <img src="SHOES/models/airmax-red.png" alt="Sold Out Air Pulse 270 Crimson">
+                    </div>
+                    <div class="product-info">
+                        <div class="card-title-row">
+                            <h4 class="product-name">Sold Out Air Pulse 270 Crimson</h4>
+                            <p class="product-price">₹12,995</p>
+                        </div>
+                        <p class="product-subtitle">New Arrival · Sports Shoes</p>
+                        <div class="card-size-header">
+                            <span class="card-size-label">Select Size</span>
+                            <button type="button" class="card-size-guide" data-info="size-guide"><i class="ph ph-ruler"></i> Size Guide</button>
+                        </div>
+                        <div class="card-sizes">
+                            <button type="button" class="card-size-btn" data-card-size="EU 40">40</button>
+                            <button type="button" class="card-size-btn" data-card-size="EU 41">41</button>
+                            <button type="button" class="card-size-btn active" data-card-size="EU 42">42</button>
+                            <button type="button" class="card-size-btn" data-card-size="EU 43">43</button>
+                            <button type="button" class="card-size-btn" data-card-size="EU 44">44</button>
+                        </div>
+                        <button type="button" class="card-add-btn"><i class="ph ph-shopping-bag"></i><span>Add to cart</span></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-na-index="2">
+                    <div class="product-img">
+                        <button type="button" class="wishlist-btn" aria-label="Save Sold Out Air Pulse 270 Cobalt"><i class="ph ph-heart"></i></button>
+                        <div class="card-swatches"><span class="card-swatch-dot" style="background:#2563EB;"></span><span class="card-swatch-dot" style="background:#111111;"></span><span class="card-swatch-dot" style="background:#E5E7EB;"></span></div>
+                        <img src="SHOES/models/airmax-blue.png" alt="Sold Out Air Pulse 270 Cobalt">
+                    </div>
+                    <div class="product-info">
+                        <div class="card-title-row">
+                            <h4 class="product-name">Sold Out Air Pulse 270 Cobalt</h4>
+                            <p class="product-price">₹12,995</p>
+                        </div>
+                        <p class="product-subtitle">New Arrival · Sports Shoes</p>
+                        <div class="card-size-header">
+                            <span class="card-size-label">Select Size</span>
+                            <button type="button" class="card-size-guide" data-info="size-guide"><i class="ph ph-ruler"></i> Size Guide</button>
+                        </div>
+                        <div class="card-sizes">
+                            <button type="button" class="card-size-btn" data-card-size="EU 40">40</button>
+                            <button type="button" class="card-size-btn" data-card-size="EU 41">41</button>
+                            <button type="button" class="card-size-btn active" data-card-size="EU 42">42</button>
+                            <button type="button" class="card-size-btn" data-card-size="EU 43">43</button>
+                            <button type="button" class="card-size-btn" data-card-size="EU 44">44</button>
+                        </div>
+                        <button type="button" class="card-add-btn"><i class="ph ph-shopping-bag"></i><span>Add to cart</span></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-na-index="3">
+                    <div class="product-img">
+                        <button type="button" class="wishlist-btn" aria-label="Save Sold Out Air Pulse 270 Noir"><i class="ph ph-heart"></i></button>
+                        <div class="card-swatches"><span class="card-swatch-dot" style="background:#171717;"></span><span class="card-swatch-dot" style="background:#4B5563;"></span></div>
+                        <img src="SHOES/models/airmax-black.png" alt="Sold Out Air Pulse 270 Noir">
+                    </div>
+                    <div class="product-info">
+                        <div class="card-title-row">
+                            <h4 class="product-name">Sold Out Air Pulse 270 Noir</h4>
+                            <p class="product-price">₹13,495</p>
+                        </div>
+                        <p class="product-subtitle">New Arrival · Sports Shoes</p>
+                        <div class="card-size-header">
+                            <span class="card-size-label">Select Size</span>
+                            <button type="button" class="card-size-guide" data-info="size-guide"><i class="ph ph-ruler"></i> Size Guide</button>
+                        </div>
+                        <div class="card-sizes">
+                            <button type="button" class="card-size-btn" data-card-size="EU 40">40</button>
+                            <button type="button" class="card-size-btn" data-card-size="EU 41">41</button>
+                            <button type="button" class="card-size-btn active" data-card-size="EU 42">42</button>
+                            <button type="button" class="card-size-btn" data-card-size="EU 43">43</button>
+                            <button type="button" class="card-size-btn" data-card-size="EU 44">44</button>
+                        </div>
+                        <button type="button" class="card-add-btn"><i class="ph ph-shopping-bag"></i><span>Add to cart</span></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promos Section -->
+    <section class="promos section-padding">
+        <div class="container promo-grid">
+            <div class="promo-card promo-dark">
+                <img src="https://images.unsplash.com/photo-1597045566677-8cf032ed6634?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                    alt="Limited Drop" class="promo-bg">
+                <div class="promo-content">
+                    <span class="promo-label">LIMITED DROP</span>
+                    <h2>EXCLUSIVE STYLES.<br>LIMITED QUANTITIES.</h2>
+                    <a href="category.html?type=all" class="btn btn-primary">SHOP NOW</a>
+                </div>
+            </div>
+
+            <div class="promo-card promo-light">
+                <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                    alt="Step Up Club" class="promo-bg" style="opacity: 0.1;">
+                <div class="promo-content">
+                    <span class="promo-label">JOIN THE SOLD OUT CLUB</span>
+                    <h2>GET REWARDS.<br>EARLY ACCESS.<br>EXCLUSIVE PERKS.</h2>
+                    <a href="#newsletter" class="btn btn-dark">JOIN NOW</a>
+                </div>
+                <div class="promo-image-right">
+                    <!-- Placeholder for the shoe box image in the design -->
+                    <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+                        alt="Shoe Box" style="mix-blend-mode: multiply; border-radius: 8px;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter" id="newsletter">
+        <div class="container newsletter-inner">
+            <div class="newsletter-text">
+                <i class="ph ph-envelope-simple"></i>
+                <div>
+                    <h4>STAY IN THE LOOP</h4>
+                    <p>Sign up for exclusive offers, new drops and more.</p>
+                </div>
+            </div>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit" class="btn btn-dark">SUBSCRIBE</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="logo footer-logo">
+                    <div class="logo-main">SOLD OUT</div>
+                </a>
+                <p>Step up your style.<br>Own every step.</p>
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i
+                            class="ph ph-instagram-logo"></i></a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i
+                            class="ph ph-facebook-logo"></i></a>
+                    <a href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok"><i
+                            class="ph ph-tiktok-logo"></i></a>
+                    <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i
+                            class="ph ph-youtube-logo"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>SHOP</h4>
+                <ul>
+                    <li><a href="category.html?type=new-in">New In</a></li>
+                    <li><a href="shoe-models.html">Shoe Models</a></li>
+                    <li><a href="category.html?type=sneakers">Sneakers</a></li>
+                    <li><a href="category.html?type=sports">Sports</a></li>
+                    <li><a href="category.html?type=formal">Formal</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>CUSTOMER CARE</h4>
+                <ul>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="#" data-info="shipping">Shipping & Delivery</a></li>
+                    <li><a href="#" data-info="returns">Returns & Exchanges</a></li>
+                    <li><a href="#" data-info="size-guide">Size Guide</a></li>
+                    <li><a href="#" data-info="track">Track Order</a></li>
+                    <li><a href="#" data-info="faq">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>COMPANY</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="#" data-info="stores">Our Stores</a></li>
+                    <li><a href="admin-login.html">Store Admin</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>HELP</h4>
+                <ul>
+                    <li><a href="#" data-info="faq">Help & FAQ</a></li>
+                    <li><a href="#" data-info="payment">Payment Options</a></li>
+                    <li><a href="category.html?type=all">Browse Catalog</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 SOLD OUT FOOTWEAR. All rights reserved.</p>
+            <div class="payment-icons">
+                <i class="ph ph-credit-card"></i>
+                <i class="ph ph-paypal-logo"></i>
+                <i class="ph ph-apple-logo"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="env.config.js"></script>
+    <script src="supabase-config.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
